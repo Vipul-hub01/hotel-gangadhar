@@ -287,64 +287,13 @@ body {
   font-size: 0.75rem;
 }
 
-/* Nav Menu */
-.nav-menu {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-}
-
-.nav-item {
-  color: var(--text-secondary);
-  text-decoration: none;
-  font-size: 0.88rem;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  transition: color 0.25s var(--ease-smooth);
-  position: relative;
-  padding: 4px 0;
-}
-
-.nav-item:hover, .nav-item.active {
-  color: var(--gold-light);
-}
-
-.nav-item.active::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background: var(--gold-primary);
-  border-radius: 2px;
-}
-
-/* Nav Actions */
+/* ==========================================================================
+   TOPBAR ACTIONS & LUXURY MENU TOGGLE (MINIMAL CLEAN FRONT)
+   ========================================================================== */
 .nav-actions {
   display: flex;
   align-items: center;
   gap: 14px;
-}
-
-.btn-ghost-call {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--text-secondary);
-  text-decoration: none;
-  font-size: 0.84rem;
-  font-weight: 600;
-  padding: 8px 14px;
-  border-radius: var(--radius-full);
-  border: 1px solid var(--border-subtle);
-  transition: all 0.25s var(--ease-smooth);
-}
-
-.btn-ghost-call:hover {
-  background: rgba(255, 255, 255, 0.08);
-  color: #fff;
-  border-color: var(--border-light);
 }
 
 .btn-primary-reserve {
@@ -354,10 +303,10 @@ body {
   background: linear-gradient(135deg, var(--hotel-crimson), var(--hotel-crimson-deep));
   color: #fff;
   text-decoration: none;
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-weight: 700;
   letter-spacing: 0.03em;
-  padding: 9px 20px;
+  padding: 10px 22px;
   border-radius: var(--radius-full);
   border: 1px solid rgba(255, 255, 255, 0.15);
   transition: all 0.3s var(--ease-smooth);
@@ -370,102 +319,316 @@ body {
   background: linear-gradient(135deg, var(--hotel-crimson-bright), var(--hotel-crimson));
 }
 
-/* Mobile Hamburger Button */
-.mobile-menu-btn {
-  display: none;
-  flex-direction: column;
-  justify-content: center;
-  gap: 5px;
-  width: 38px;
-  height: 38px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-sm);
+/* Luxury Menu Button (Front Visible Trigger) */
+.nav-menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border-light);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
   cursor: pointer;
-  padding: 8px;
-}
-
-.mobile-menu-btn span {
-  display: block;
-  height: 2px;
-  width: 100%;
-  background: #fff;
+  color: #fff;
   transition: all 0.3s var(--ease-smooth);
 }
 
-.mobile-menu-btn.open span:nth-child(1) {
-  transform: translateY(7px) rotate(45deg);
-}
-.mobile-menu-btn.open span:nth-child(2) {
-  opacity: 0;
-}
-.mobile-menu-btn.open span:nth-child(3) {
-  transform: translateY(-7px) rotate(-45deg);
+.nav-menu-toggle:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: var(--gold-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
 }
 
-/* Mobile Navigation Panel */
-.mobile-nav-panel {
-  display: none;
-  position: absolute;
-  top: var(--nav-height);
-  left: 0;
+.menu-burger-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  width: 18px;
+  height: 14px;
+}
+
+.menu-burger-icon span {
+  display: block;
+  height: 2px;
   width: 100%;
-  background: rgba(7, 8, 11, 0.98);
-  backdrop-filter: blur(24px);
-  border-bottom: 1px solid var(--border-light);
-  padding: 24px;
-  flex-direction: column;
-  gap: 20px;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+  background: var(--gold-light);
+  border-radius: 2px;
+  transition: all 0.25s var(--ease-smooth);
 }
 
-.mobile-nav-panel.open {
-  display: flex;
+.nav-menu-toggle:hover .menu-burger-icon span {
+  background: #fff;
 }
 
-.mobile-nav-links {
+.menu-burger-label {
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #fff;
+}
+
+/* ==========================================================================
+   OFF-CANVAS LUXURY GLASS MENU DRAWER
+   ========================================================================== */
+.menu-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2900;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s var(--ease-smooth);
+}
+
+.menu-drawer-backdrop.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.menu-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  max-width: 520px;
+  z-index: 3000;
+  background: rgba(11, 16, 13, 0.95);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border-left: 1px solid var(--border-gold);
+  box-shadow: -20px 0 60px rgba(0, 0, 0, 0.85);
+  transform: translateX(100%);
+  visibility: hidden;
+  transition: transform 0.45s var(--ease-cinematic), visibility 0.45s;
+  overflow-y: auto;
+}
+
+.menu-drawer.open {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+.menu-drawer-inner {
+  padding: 32px 28px;
   display: flex;
   flex-direction: column;
+  min-height: 100%;
+}
+
+.menu-drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 20px;
+}
+
+.drawer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.drawer-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--gold-primary);
+}
+
+.drawer-title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: #fff;
+  display: block;
+}
+
+.drawer-sub {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  letter-spacing: 0.15em;
+  display: block;
+}
+
+.menu-drawer-close {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border-subtle);
+  color: #fff;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-size: 1.6rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s var(--ease-smooth);
+}
+
+.menu-drawer-close:hover {
+  background: rgba(229, 56, 59, 0.8);
+  transform: rotate(90deg);
+}
+
+/* Weather & Altitude HUD Card inside Drawer */
+.drawer-weather-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.weather-meta-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Navigation Links inside Drawer */
+.drawer-nav-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 24px;
+}
+
+.drawer-nav-link {
+  display: flex;
+  align-items: center;
   gap: 14px;
-}
-
-.mob-link {
-  color: var(--text-secondary);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  color: #e2e8f0;
   text-decoration: none;
-  font-size: 1rem;
+  font-size: 0.96rem;
   font-weight: 600;
-  padding: 8px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.2s var(--ease-smooth);
 }
 
-.mob-link:hover {
-  color: var(--gold-primary);
+.drawer-nav-link .d-num {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--gold-light);
+  opacity: 0.8;
+  width: 20px;
 }
 
-.mob-cta-group {
+.drawer-nav-link .d-label {
+  color: var(--text-primary);
+}
+
+.drawer-nav-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateX(6px);
+  color: #fff;
+}
+
+.drawer-nav-link:hover .d-label {
+  color: var(--gold-light);
+}
+
+/* Drawer Action Buttons */
+.drawer-action-cards {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  margin-top: 10px;
+  margin-bottom: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
 }
 
-.btn-mob-call, .btn-mob-book {
-  text-align: center;
+.drawer-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   padding: 12px;
   border-radius: var(--radius-md);
-  font-weight: 700;
   text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: all 0.2s var(--ease-smooth);
 }
 
-.btn-mob-call {
-  background: rgba(255, 255, 255, 0.08);
-  color: #fff;
-  border: 1px solid var(--border-light);
+.drawer-btn.brochure {
+  background: linear-gradient(135deg, rgba(229, 169, 60, 0.2), rgba(217, 119, 6, 0.3));
+  border: 1px solid var(--border-gold);
+  color: var(--gold-light);
 }
 
-.btn-mob-book {
-  background: linear-gradient(135deg, #e5a93c, #d97706);
+.drawer-btn.brochure:hover {
+  background: linear-gradient(135deg, var(--gold-primary), #d97706);
   color: #000;
+}
+
+.drawer-btn-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.drawer-btn.call {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border-light);
+  color: #fff;
+}
+
+.drawer-btn.wa {
+  background: rgba(37, 211, 102, 0.18);
+  border: 1px solid rgba(37, 211, 102, 0.35);
+  color: #34d399;
+}
+
+/* Drawer Portals */
+.drawer-portals {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.drawer-portal-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.drawer-portal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.drawer-portal-links a {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  transition: all 0.2s var(--ease-smooth);
+}
+
+.drawer-portal-links a:hover {
+  border-color: var(--gold-primary);
+  color: var(--gold-light);
 }
 
 /* ==========================================================================
@@ -2567,12 +2730,6 @@ section {
    RESPONSIVE BREAKPOINTS
    ========================================================================== */
 @media (max-width: 1024px) {
-  .nav-menu, .weather-badge {
-    display: none;
-  }
-  .mobile-menu-btn {
-    display: flex;
-  }
   .story-grid-container,
   .dining-container,
   .location-container,

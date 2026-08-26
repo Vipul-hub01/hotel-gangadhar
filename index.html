@@ -107,91 +107,150 @@
 
   <main class="site-main">
     <!-- Sticky Glassmorphic Navbar -->
+    <!-- Sticky Glassmorphic Navbar -->
     <header id="main-nav" class="nav-glass">
-    <div class="nav-container">
-      <a href="#hero" class="brand-logo" aria-label="Hotel Gangadhar Home">
-        <div class="brand-crest">
-          <img src="assets/images/logo.png" alt="Hotel Gangadhar Official Logo" class="brand-logo-img">
-        </div>
-        <div class="brand-text">
-          <span class="brand-title">HOTEL GANGADHAR</span>
-          <span class="brand-sub">TADOLI • CHAMBA • HIMACHAL PRADESH</span>
-        </div>
-      </a>
-
-      <!-- Mountain Weather Widget & Flight HUD -->
-      <div class="weather-badge" title="Live Himalayan Altitude & Flight">
-        <span class="weather-icon">🏔️</span>
-        <div class="weather-meta">
-          <span class="weather-temp" id="hud-chapter-name">ALPINE MEADOWS</span>
-          <span class="weather-loc" id="hud-chapter-num">CHAPTER 01</span>
-        </div>
-        <div class="rating-pill">
-          <span class="star-icon">★</span> 4.9 (99)
-        </div>
-      </div>
-
-      <!-- Desktop Nav Links -->
-      <nav class="nav-menu" id="nav-links">
-        <a href="#hero" class="nav-item active">Home</a>
-        <a href="#story" class="nav-item">Real Property</a>
-        <a href="#suites" class="nav-item">Rooms & Rates</a>
-        <a href="#dining" class="nav-item">Gastronomy</a>
-        <a href="#excursions" class="nav-item">Sightseeing</a>
-        <a href="#gallery" class="nav-item">Real Photos</a>
-        <a href="#reviews" class="nav-item">Reviews</a>
-        <a href="#location" class="nav-item">Location</a>
-        <a href="assets/docs/Hotel_Gangadhar_Travel_Brochure.pdf" download="Hotel_Gangadhar_Travel_Brochure.pdf" class="nav-item nav-brochure-btn" title="Download Digital PDF Brochure">📄 Brochure</a>
-      </nav>
-
-      <!-- Nav CTA Actions -->
-      <div class="nav-actions">
-        <a href="tel:+919317901692" class="btn-ghost-call" title="Call Hotel Gangadhar">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-            <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.44-5.15-3.75-6.59-6.59l1.97-1.57c.29-.29.38-.72.24-1.01A11.36 11.36 0 0 1 8.56 4.3c0-.55-.45-1-1-1H4.03c-.55 0-1 .45-1 1 0 9.39 7.64 17.03 17.03 17.03.55 0 1-.45 1-1v-3.53c0-.55-.45-1-.99-1.02z"/>
-          </svg>
-          <span>9317901692</span>
+      <div class="nav-container">
+        <!-- Brand Logo & Hotel Name -->
+        <a href="#hero" class="brand-logo" aria-label="Hotel Gangadhar Home">
+          <div class="brand-crest">
+            <img src="assets/images/logo.png" alt="Hotel Gangadhar Official Logo" class="brand-logo-img">
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">HOTEL GANGADHAR</span>
+            <span class="brand-sub">TADOLI • CHAMBA • HIMACHAL PRADESH</span>
+          </div>
         </a>
-        <a href="#book-calculator" class="btn-primary-reserve">
-          <span>Reserve Room</span>
-          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5">
-            <path d="M5 12h14M12 5l7 7-7 7"/>
-          </svg>
-        </a>
-        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle mobile menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </div>
 
-    <!-- Live Scroll Flight Progress Bar on Nav Border -->
-    <div class="nav-progress-bar">
-      <div class="nav-progress-fill" id="hud-progress-fill"></div>
-    </div>
+        <!-- Right Side Front Elements: Reservation & Sleek Menu Button -->
+        <div class="nav-actions">
+          <a href="#book-calculator" class="btn-primary-reserve">
+            <span>Reserve Room</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <button class="nav-menu-toggle" id="menu-drawer-btn" aria-label="Open Navigation Menu">
+            <span class="menu-burger-icon">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+            <span class="menu-burger-label">MENU</span>
+          </button>
+        </div>
+      </div>
 
-    <!-- Mobile Dropdown Menu -->
-    <div class="mobile-nav-panel" id="mobile-nav-panel">
-      <div class="mobile-nav-links">
-        <a href="#hero" class="mob-link">01. Home & Drone Flight</a>
-        <a href="#story" class="mob-link">02. Real Hotel Property</a>
-        <a href="#suites" class="mob-link">03. AC & Non-AC Rooms (₹1k-₹3k)</a>
-        <a href="#dining" class="mob-link">04. Authentic Himachali Meals</a>
-        <a href="#excursions" class="mob-link">05. Nearby Sightseeing & Tours</a>
-        <a href="#amenities" class="mob-link">06. Full Hotel Amenities</a>
-        <a href="#gallery" class="mob-link">07. 100% Real Photo Gallery</a>
-        <a href="#reviews" class="mob-link">08. Google Reviews (4.9★)</a>
-        <a href="#book-calculator" class="mob-link">09. Instant Booking Calculator</a>
-        <a href="#location" class="mob-link">10. Location & Driving Map</a>
-        <a href="assets/docs/Hotel_Gangadhar_Travel_Brochure.pdf" download="Hotel_Gangadhar_Travel_Brochure.pdf" class="mob-link mob-brochure-link">📄 Download PDF Travel Brochure</a>
+      <!-- Live Scroll Flight Progress Bar on Nav Border -->
+      <div class="nav-progress-bar">
+        <div class="nav-progress-fill" id="hud-progress-fill"></div>
       </div>
-      <div class="mob-cta-group">
-        <a href="tel:+919317901692" class="btn-mob-call">📞 Call 9317901692</a>
-        <a href="#book-calculator" class="btn-mob-book">✨ Instant Booking</a>
+    </header>
+
+    <!-- Luxury Off-Canvas Glass Menu Drawer -->
+    <div class="menu-drawer-backdrop" id="menu-drawer-backdrop"></div>
+    <aside class="menu-drawer" id="menu-drawer">
+      <div class="menu-drawer-inner">
+        
+        <!-- Drawer Header -->
+        <div class="menu-drawer-header">
+          <div class="drawer-brand">
+            <img src="assets/images/logo.png" alt="Hotel Gangadhar Logo" class="drawer-logo">
+            <div>
+              <span class="drawer-title">HOTEL GANGADHAR</span>
+              <span class="drawer-sub">TADOLI • CHAMBA • HIMACHAL PRADESH</span>
+            </div>
+          </div>
+          <button class="menu-drawer-close" id="close-menu-drawer" aria-label="Close Menu">
+            <span>&times;</span>
+          </button>
+        </div>
+
+        <!-- Live Mountain Weather & Flight HUD Inside Menu -->
+        <div class="drawer-weather-card">
+          <div class="weather-meta-group">
+            <span class="weather-icon">🏔️</span>
+            <div>
+              <div class="weather-temp" id="hud-chapter-name">ALPINE MEADOWS</div>
+              <div class="weather-loc" id="hud-chapter-num">CHAPTER 01 • SCENIC FLIGHT</div>
+            </div>
+          </div>
+          <div class="rating-pill">
+            <span class="star-icon">★</span> 4.9 (99+ Reviews)
+          </div>
+        </div>
+
+        <!-- Full Navigation Links Grid -->
+        <nav class="drawer-nav-grid">
+          <a href="#hero" class="drawer-nav-link">
+            <span class="d-num">01</span>
+            <span class="d-label">Home & Himalayan Flight</span>
+          </a>
+          <a href="#story" class="drawer-nav-link">
+            <span class="d-num">02</span>
+            <span class="d-label">Real Hotel Property Story</span>
+          </a>
+          <a href="#suites" class="drawer-nav-link">
+            <span class="d-num">03</span>
+            <span class="d-label">AC & Non-AC Rooms (₹1k-₹3k)</span>
+          </a>
+          <a href="#dining" class="drawer-nav-link">
+            <span class="d-num">04</span>
+            <span class="d-label">Himachali Restaurant & Dining</span>
+          </a>
+          <a href="#excursions" class="drawer-nav-link">
+            <span class="d-num">05</span>
+            <span class="d-label">Khajjiar & Regional Sightseeing</span>
+          </a>
+          <a href="#amenities" class="drawer-nav-link">
+            <span class="d-num">06</span>
+            <span class="d-label">Hotel Amenities & Parking</span>
+          </a>
+          <a href="#gallery" class="drawer-nav-link">
+            <span class="d-num">07</span>
+            <span class="d-label">100% Real Photo Gallery</span>
+          </a>
+          <a href="#reviews" class="drawer-nav-link">
+            <span class="d-num">08</span>
+            <span class="d-label">Google Reviews (4.9 ★)</span>
+          </a>
+          <a href="#book-calculator" class="drawer-nav-link">
+            <span class="d-num">09</span>
+            <span class="d-label">Live Price & Booking Calculator</span>
+          </a>
+          <a href="#location" class="drawer-nav-link">
+            <span class="d-num">10</span>
+            <span class="d-label">Location, Driving Map & Distances</span>
+          </a>
+        </nav>
+
+        <!-- Quick Action Buttons inside Drawer -->
+        <div class="drawer-action-cards">
+          <a href="assets/docs/Hotel_Gangadhar_Travel_Brochure.pdf" download="Hotel_Gangadhar_Travel_Brochure.pdf" class="drawer-btn brochure">
+            <span>📄 Download Travel Brochure (PDF)</span>
+          </a>
+          <div class="drawer-btn-row">
+            <a href="tel:+919317901692" class="drawer-btn call">
+              <span>📞 Call 9317901692</span>
+            </a>
+            <a href="https://wa.me/919317901692?text=Hi%20Hotel%20Gangadhar,%20I%20want%20to%20check%20room%20availability." target="_blank" class="drawer-btn wa">
+              <span>💬 WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Verified Portals Footer inside Drawer -->
+        <div class="drawer-portals">
+          <span class="drawer-portal-label">Verified Online Portals:</span>
+          <div class="drawer-portal-links">
+            <a href="https://www.booking.com/Share-kkcbTOy" target="_blank" rel="noopener">🏨 Booking.com</a>
+            <a href="https://www.agoda.com/hotel-gangadhar/hotel/chamba-hp-in.html" target="_blank" rel="noopener">🌏 Agoda</a>
+            <a href="https://maps.google.com/maps?q=Hotel+Gangadhar+Chamba+Tadoli" target="_blank" rel="noopener">📍 Google Maps</a>
+            <a href="https://www.justdial.com/Chamba-Himachal-Pradesh/Hotel-Gangadhar-Parel/9999P1899-1899-230528145229-U6I8_BZDET" target="_blank" rel="noopener">🔍 Justdial</a>
+          </div>
+        </div>
+
       </div>
-    </div>
-  </header>
+    </aside>
 
   <!-- ========================================================= -->
   <!-- SECTION 1: HERO SHOWCASE (FLOATING OVER SCROLLING DRONE) -->

@@ -633,48 +633,46 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // =========================================================================
-  // 11. MOBILE MENU & NAV CONTROLLER
+  // 11. LUXURY OFF-CANVAS MENU DRAWER CONTROLLER
   // =========================================================================
-  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-  const mobileNavPanel = document.getElementById('mobile-nav-panel');
+  const menuDrawerBtn = document.getElementById('menu-drawer-btn');
+  const menuDrawer = document.getElementById('menu-drawer');
+  const menuDrawerBackdrop = document.getElementById('menu-drawer-backdrop');
+  const closeMenuDrawer = document.getElementById('close-menu-drawer');
 
-  if (mobileMenuBtn && mobileNavPanel) {
-    mobileMenuBtn.addEventListener('click', () => {
-      mobileMenuBtn.classList.toggle('open');
-      mobileNavPanel.classList.toggle('open');
-    });
+  function openMenuDrawer() {
+    if (menuDrawer && menuDrawerBackdrop) {
+      menuDrawer.classList.add('open');
+      menuDrawerBackdrop.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+  }
 
-    mobileNavPanel.querySelectorAll('a').forEach(link => {
+  function closeMenuDrawerFunc() {
+    if (menuDrawer && menuDrawerBackdrop) {
+      menuDrawer.classList.remove('open');
+      menuDrawerBackdrop.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  }
+
+  if (menuDrawerBtn) menuDrawerBtn.addEventListener('click', openMenuDrawer);
+  if (closeMenuDrawer) closeMenuDrawer.addEventListener('click', closeMenuDrawerFunc);
+  if (menuDrawerBackdrop) menuDrawerBackdrop.addEventListener('click', closeMenuDrawerFunc);
+
+  if (menuDrawer) {
+    menuDrawer.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
-        mobileMenuBtn.classList.remove('open');
-        mobileNavPanel.classList.remove('open');
+        closeMenuDrawerFunc();
       });
     });
   }
 
-  // Active Nav Item Tracking
-  const navLinks = document.querySelectorAll('.nav-menu .nav-item');
-  const sections = document.querySelectorAll('section[id]');
-
-  window.addEventListener('scroll', () => {
-    let currentSec = '';
-    const scrollPos = window.scrollY + 120;
-
-    sections.forEach(sec => {
-      const top = sec.offsetTop;
-      const height = sec.offsetHeight;
-      if (scrollPos >= top && scrollPos < top + height) {
-        currentSec = sec.getAttribute('id');
-      }
-    });
-
-    navLinks.forEach(link => {
-      link.classList.remove('active');
-      if (link.getAttribute('href') === `#${currentSec}`) {
-        link.classList.add('active');
-      }
-    });
-  }, { passive: true });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && menuDrawer && menuDrawer.classList.contains('open')) {
+      closeMenuDrawerFunc();
+    }
+  });
 
   // =========================================================================
   // 12. DIGITAL BROCHURE MODAL & PRINT CONTROLLER

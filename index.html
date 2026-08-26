@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Gangadhar | Real Himalayan Mountain Hotel | Chamba, Himachal Pradesh</title>
+  
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="Official website of Hotel Gangadhar in Chamba, Himachal Pradesh (4.9★). 100% real photos of our 4-story boutique property in Tadoli, comfortable AC & Non-AC rooms (₹1,000–₹3,000), delicious Himachali meals, and free highway parking.">
+  <meta name="keywords" content="Hotel Gangadhar, Chamba Hotel, Hotel in Chamba Himachal Pradesh, Tadoli Hotel, Himalayan Mountain Resort, Best Hotel in Chamba Pathankot Road, Budget Luxury Hotel Chamba, AC Rooms Chamba">
+  <meta name="author" content="Hotel Gangadhar Chamba">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hotelgangadharchamba.com/">
+  <meta property="og:title" content="Hotel Gangadhar | Real Himalayan Sanctuary in Chamba, HP">
+  <meta property="og:description" content="100% Real photos of Hotel Gangadhar in Chamba, HP. 4.9★ rated AC and Non-AC rooms, delicious meals, and serene mountain views.">
+  <meta property="og:image" content="assets/images/real-exterior-day.webp">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Hotel Gangadhar | Chamba, Himachal Pradesh">
+  <meta property="twitter:description" content="4.9★ Rated Himalayan Mountain Hotel. AC & Non-AC Rooms ₹1,000 - ₹3,000.">
+  <meta property="twitter:image" content="assets/images/real-exterior-day.webp">
+
+  <!-- Schema.org JSON-LD for Hotel -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Hotel Gangadhar",
+    "image": "assets/images/real-exterior-day.webp",
+    "description": "A 4.9-star boutique mountain hotel along Chamba-Pathankot Road with heated/cooled AC rooms, Non-AC rooms, in-house Himachali restaurant, and free highway parking.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Chamba - Pathankot Rd, Tadoli, Udaipur Khas",
+      "addressLocality": "Chamba",
+      "addressRegion": "Himachal Pradesh",
+      "postalCode": "176314",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 32.5534,
+      "longitude": 76.1258
+    },
+    "telephone": "+919317901692",
+    "priceRange": "₹1000 - ₹3000",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "99",
+      "bestRating": "5"
+    },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Free High-Speed Wi-Fi", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Hot & Cold Air Conditioning", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Free On-Site Highway Parking", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Himachali & North Indian Restaurant", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "24/7 Hot Running Water", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Laundry Service", "value": true }
+    ]
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/logo-256.png">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========================================================= -->
+  <!-- FULL WEBSITE FIXED 300-FRAME SCROLLING DRONE BACKGROUND -->
+  <!-- ========================================================= -->
+  <div class="global-canvas-bg" id="global-canvas-container">
+    <canvas id="scroll-canvas"></canvas>
+    <div class="global-canvas-overlay"></div>
+    <div class="global-canvas-grain"></div>
+
+    <!-- Canvas Preloader -->
+    <div id="canvas-loader" class="canvas-loader">
+      <div class="loader-spinner"></div>
+      <div class="loader-text">
+        <span class="loader-pct" id="loader-pct">0%</span>
+        <span class="loader-sub">Preparing Himalayan Flight Background...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ambient Sound / Atmosphere Synthesizer Control -->
+  <button id="soundscape-toggle" class="soundscape-pill" aria-label="Toggle Mountain Wind Soundscape">
+    <svg class="sound-icon sound-off" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+      <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>
+    </svg>
+    <svg class="sound-icon sound-on hidden" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+      <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+    </svg>
+    <span class="sound-label">Mountain Ambiance</span>
+  </button>
+
+  <main class="site-main">
+    <!-- Sticky Glassmorphic Navbar -->
+    <header id="main-nav" class="nav-glass">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo" aria-label="Hotel Gangadhar Home">
+        <div class="brand-crest">
+          <img src="assets/images/logo.png" alt="Hotel Gangadhar Official Logo" class="brand-logo-img">
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">HOTEL GANGADHAR</span>
+          <span class="brand-sub">TADOLI • CHAMBA • HIMACHAL PRADESH</span>
+        </div>
+      </a>
+
+      <!-- Mountain Weather Widget & Flight HUD -->
+      <div class="weather-badge" title="Live Himalayan Altitude & Flight">
+        <span class="weather-icon">🏔️</span>
+        <div class="weather-meta">
+          <span class="weather-temp" id="hud-chapter-name">ALPINE MEADOWS</span>
+          <span class="weather-loc" id="hud-chapter-num">CHAPTER 01</span>
+        </div>
+        <div class="rating-pill">
+          <span class="star-icon">★</span> 4.9 (99)
+        </div>
+      </div>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-menu" id="nav-links">
+        <a href="#hero" class="nav-item active">Home</a>
+        <a href="#story" class="nav-item">Real Property</a>
+        <a href="#suites" class="nav-item">Rooms & Rates</a>
+        <a href="#dining" class="nav-item">Gastronomy</a>
+        <a href="#excursions" class="nav-item">Sightseeing</a>
+        <a href="#gallery" class="nav-item">Real Photos</a>
+        <a href="#reviews" class="nav-item">Reviews</a>
+        <a href="#location" class="nav-item">Location</a>
+        <a href="assets/docs/Hotel_Gangadhar_Travel_Brochure.pdf" download="Hotel_Gangadhar_Travel_Brochure.pdf" class="nav-item nav-brochure-btn" title="Download Digital PDF Brochure">📄 Brochure</a>
+      </nav>
+
+      <!-- Nav CTA Actions -->
+      <div class="nav-actions">
+        <a href="tel:+919317901692" class="btn-ghost-call" title="Call Hotel Gangadhar">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+            <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.44-5.15-3.75-6.59-6.59l1.97-1.57c.29-.29.38-.72.24-1.01A11.36 11.36 0 0 1 8.56 4.3c0-.55-.45-1-1-1H4.03c-.55 0-1 .45-1 1 0 9.39 7.64 17.03 17.03 17.03.55 0 1-.45 1-1v-3.53c0-.55-.45-1-.99-1.02z"/>
+          </svg>
+          <span>9317901692</span>
+        </a>
+        <a href="#book-calculator" class="btn-primary-reserve">
+          <span>Reserve Room</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Live Scroll Flight Progress Bar on Nav Border -->
+    <div class="nav-progress-bar">
+      <div class="nav-progress-fill" id="hud-progress-fill"></div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+      <div class="mobile-nav-links">
+        <a href="#hero" class="mob-link">01. Home & Drone Flight</a>
+        <a href="#story" class="mob-link">02. Real Hotel Property</a>
+        <a href="#suites" class="mob-link">03. AC & Non-AC Rooms (₹1k-₹3k)</a>
+        <a href="#dining" class="mob-link">04. Authentic Himachali Meals</a>
+        <a href="#excursions" class="mob-link">05. Nearby Sightseeing & Tours</a>
+        <a href="#amenities" class="mob-link">06. Full Hotel Amenities</a>
+        <a href="#gallery" class="mob-link">07. 100% Real Photo Gallery</a>
+        <a href="#reviews" class="mob-link">08. Google Reviews (4.9★)</a>
+        <a href="#book-calculator" class="mob-link">09. Instant Booking Calculator</a>
+        <a href="#location" class="mob-link">10. Location & Driving Map</a>
+        <a href="assets/docs/Hotel_Gangadhar_Travel_Brochure.pdf" download="Hotel_Gangadhar_Travel_Brochure.pdf" class="mob-link mob-brochure-link">📄 Download PDF Travel Brochure</a>
+      </div>
+      <div class="mob-cta-group">
+        <a href="tel:+919317901692" class="btn-mob-call">📞 Call 9317901692</a>
+        <a href="#book-calculator" class="btn-mob-book">✨ Instant Booking</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 1: HERO SHOWCASE (FLOATING OVER SCROLLING DRONE) -->
+  <!-- ========================================================= -->
+  <section id="hero" class="hero-showcase-section">
+    <div class="hero-showcase-container">
+      
+      <div class="hero-badge-top" data-reveal="fade">
+        <span class="badge-dot"></span>
+        <span>HIMALAYAN MOUNTAIN SANCTUARY • TADOLI, CHAMBA</span>
+        <span class="badge-rating">★ 4.9 (99 Reviews)</span>
+      </div>
+
+      <h1 class="hero-main-title" data-reveal>
+        HOTEL GANGADHAR<br>
+        <span class="text-gold">CHAMBA, HIMACHAL PRADESH</span>
+      </h1>
+
+      <p class="hero-lead-text" data-reveal data-stagger="1">
+        Experience tranquil mountain living along Chamba-Pathankot Road. 4-Story boutique property with comfortable <strong>AC & Non-AC rooms (₹1,000–₹3,000)</strong>, authentic Himachali meals, private roadside parking, and sweeping alpine vistas.
+      </p>
+
+      <div class="hero-cta-group" data-reveal data-stagger="2">
+        <a href="#book-calculator" class="btn-hero-main">
+          <span>Reserve AC / Non-AC Room</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="assets/docs/Hotel_Gangadhar_Travel_Brochure.pdf" download="Hotel_Gangadhar_Travel_Brochure.pdf" class="btn-hero-brochure" title="Download Official Travel Brochure (PDF)">
+          <span>📄 Digital Brochure (PDF)</span>
+        </a>
+        <a href="tel:+919317901692" class="btn-hero-call">
+          <span>📞 Call 9317901692</span>
+        </a>
+        <a href="https://wa.me/919317901692?text=Hi%20Hotel%20Gangadhar,%20I%20want%20to%20check%20room%20availability." target="_blank" class="btn-hero-wa">
+          <span>💬 WhatsApp</span>
+        </a>
+      </div>
+
+      <!-- Quick Feature Pill Badges -->
+      <div class="hero-pills-row" data-reveal data-stagger="3">
+        <div class="hero-pill">🏢 4 Floors • 10 Rooms</div>
+        <div class="hero-pill">❄️/🔥 Hot & Cold AC</div>
+        <div class="hero-pill">🚗 Free Highway Parking</div>
+        <div class="hero-pill">🍲 Yummy Pahadi Food</div>
+        <div class="hero-pill">🚿 24/7 Hot Running Water</div>
+      </div>
+
+      <!-- Scroll Down Flight Prompt -->
+      <div class="scroll-flight-hint" id="scroll-hint" data-reveal="fade" data-stagger="4">
+        <span>SCROLL DOWN TO FLY ACROSS THE HIMALAYAS</span>
+        <div class="scroll-mouse-icon">
+          <div class="scroll-mouse-wheel"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 2: BRAND MANIFESTO -->
+  <!-- ========================================================= -->
+  <section id="manifesto" class="manifesto-section">
+    <div class="manifesto-container">
+      <div class="section-eyebrow" data-reveal>AUTHENTIC HOSPITALITY</div>
+      <h2 class="manifesto-quote" data-reveal data-stagger="1">
+        "BRIGHT INTERIORS, REAL MOUNTAIN VIEWS, AND HOMESTYLE WARMTH IN THE HEART OF CHAMBA."
+      </h2>
+      <p class="manifesto-subtext" data-reveal data-stagger="2">
+        Located along the Chamba - Pathankot Road in Tadoli, Udaipur Khas. Hotel Gangadhar is rated <strong>4.9 ★ by 99+ travelers</strong> for cleanliness, delicious meals, and honest rates ranging from ₹1,000 to ₹3,000 per night.
+      </p>
+
+      <!-- Impact Stats Grid -->
+      <div class="stats-grid">
+        <div class="stat-card" data-reveal="zoom" data-stagger="1">
+          <div class="stat-num text-gold">4.9 ★</div>
+          <div class="stat-label">Google Review Score</div>
+          <div class="stat-desc">Based on 99+ verified traveler ratings</div>
+        </div>
+        <div class="stat-card" data-reveal="zoom" data-stagger="2">
+          <div class="stat-num text-gold">100%</div>
+          <div class="stat-label">Real Photos</div>
+          <div class="stat-desc">All room & exterior photos shown are authentic</div>
+        </div>
+        <div class="stat-card" data-reveal="zoom" data-stagger="3">
+          <div class="stat-num text-gold">2 Types</div>
+          <div class="stat-label">AC & Non-AC Rooms</div>
+          <div class="stat-desc">Transparent rates from ₹1,000 to ₹3,000/night</div>
+        </div>
+        <div class="stat-card" data-reveal="zoom" data-stagger="4">
+          <div class="stat-num text-gold">24 / 7</div>
+          <div class="stat-label">Himalayan Care</div>
+          <div class="stat-desc">Room service, secure parking & dining</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 3: STORY & REAL PROPERTY -->
+  <!-- ========================================================= -->
+  <section id="story" class="story-section">
+    <div class="story-grid-container">
+      <div class="story-image-col" data-reveal="left">
+        <div class="story-image-frame">
+          <img src="assets/images/real-exterior-day.webp" alt="Real photo of Hotel Gangadhar 4-story building in Chamba Himachal Pradesh" class="story-img" loading="lazy">
+          <div class="story-floating-badge parallax-badge">
+            <span class="badge-icon">📍</span>
+            <div>
+              <strong>Hotel Gangadhar (Real Photo)</strong>
+              <small>Tadoli, Udaipur Khas, Chamba-Pathankot Rd</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="story-text-col" data-reveal="right">
+        <div class="section-eyebrow">VERIFIED PROPERTY</div>
+        <h3 class="section-title">A Peaceful Mountain Retreat Along Chamba-Pathankot Road</h3>
+        <p class="body-text">
+          Hotel Gangadhar is a 4-floor boutique hotel with 10 well-appointed rooms featuring bright, contemporary interiors. Nestled in village Tadoli just before Chamba town, we offer tranquil surroundings away from town traffic with sweeping views of the green valley.
+        </p>
+        <p class="body-text">
+          Whether you are traveling solo, on a family road trip, or touring Himachal, choose between our AC rooms (with hot & cold climate control) and Non-AC rooms (with natural mountain air). Enjoy free private parking directly off the highway, high-speed Wi-Fi, and freshly prepared hot meals.
+        </p>
+        
+        <div class="story-features-list">
+          <div class="story-feat-item" data-reveal="zoom" data-stagger="1">
+            <div class="feat-icon">🏢</div>
+            <div>
+              <strong>4 Floors & 10 Designer Rooms</strong>
+              <p>Bright, colorful accent walls, geometric false ceilings, and clean tiled floors.</p>
+            </div>
+          </div>
+          <div class="story-feat-item" data-reveal="zoom" data-stagger="2">
+            <div class="feat-icon">🚗</div>
+            <div>
+              <strong>Spacious Free On-Site Parking</strong>
+              <p>Safe private parking right off the highway for cars, SUVs, and bikes.</p>
+            </div>
+          </div>
+          <div class="story-feat-item" data-reveal="zoom" data-stagger="3">
+            <div class="feat-icon">🗺️</div>
+            <div>
+              <strong>Sightseeing & Travel Assistance</strong>
+              <p>Convenient base to explore Khajjiar, Chamera Lake, and historic Chamba.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 4: REAL SUITES & RATES SHOWCASE (AC & NON-AC) -->
+  <!-- ========================================================= -->
+  <section id="suites" class="suites-section">
+    <div class="section-header" data-reveal>
+      <div class="section-eyebrow">ROOM CATEGORIES & PRICING</div>
+      <h2 class="section-title">AC & Non-AC Rooms</h2>
+      <p class="section-desc">
+        All room photos below are 100% real photographs of Hotel Gangadhar. Transparent rates from ₹1,000 to ₹3,000 per night.
+      </p>
+    </div>
+
+    <!-- Room Category Filter Tabs -->
+    <div class="room-tabs-container" data-reveal data-stagger="1">
+      <button class="room-tab active" data-target="suite-all">All Rooms</button>
+      <button class="room-tab" data-target="room-ac">AC Rooms (₹2,200)</button>
+      <button class="room-tab" data-target="room-nonac">Non-AC Rooms (₹1,200)</button>
+    </div>
+
+    <!-- Suites Cards Grid (2 Categories) -->
+    <div class="suites-grid" id="suites-container" style="max-width: 960px;">
+
+      <!-- Room Card 1: Non-AC Room (Real Photo) -->
+      <div class="room-card" data-category="room-nonac" data-reveal="zoom" data-stagger="1">
+        <div class="room-media">
+          <img src="assets/images/real-room-coffee.webp" alt="Real Non-AC Mountain Room at Hotel Gangadhar" loading="lazy">
+          <div class="room-tier-badge">Budget Friendly</div>
+          <div class="room-price-overlay">
+            <span class="currency">₹</span><span class="amount">1,200</span><span class="unit">/ night</span>
+          </div>
+        </div>
+        <div class="room-body">
+          <div class="room-meta-top">
+            <span class="room-capacity">👥 2-3 Guests</span>
+            <span class="room-size">📐 220 sq.ft</span>
+            <span class="room-bed">🛏️ Comfortable Double Bed</span>
+          </div>
+          <h3 class="room-name">Non-AC Mountain Room</h3>
+          <p class="room-summary">
+            Naturally cool with fresh Himalayan mountain air. Features a large window opening to terraced green fields, ceiling fan, clean double bed with warm quilts, flat screen TV, wardrobe, and attached bath with 24/7 hot water.
+          </p>
+          <div class="room-perks">
+            <span class="perk-tag">✓ Natural Mountain Breeze</span>
+            <span class="perk-tag">✓ High-Speed Ceiling Fan</span>
+            <span class="perk-tag">✓ Green Valley Window View</span>
+            <span class="perk-tag">✓ Free High-Speed Wi-Fi</span>
+            <span class="perk-tag">✓ Flat Screen TV</span>
+            <span class="perk-tag">✓ 24/7 Hot Water Geyser</span>
+          </div>
+          <div class="room-card-actions">
+            <button class="btn-card-book" onclick="quickSelectRoom('Non-AC Mountain Room', 1200)">
+              <span>Reserve Non-AC Room</span>
+            </button>
+            <a href="https://wa.me/919317901692?text=Hi%20Hotel%20Gangadhar,%20I%20want%20to%20book%20the%20Non-AC%20Room%20(₹1,200/night)." target="_blank" class="btn-card-wa" title="WhatsApp Inquiry">
+              💬 WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Room Card 2: AC Room (Real Photo) -->
+      <div class="room-card featured" data-category="room-ac" data-reveal="zoom" data-stagger="2">
+        <div class="room-media">
+          <img src="assets/images/real-room-orange.webp" alt="Real AC Room with Climate Control at Hotel Gangadhar" loading="lazy">
+          <div class="room-tier-badge gold">Hot & Cold AC ★ 4.9</div>
+          <div class="room-price-overlay">
+            <span class="currency">₹</span><span class="amount">2,200</span><span class="unit">/ night</span>
+          </div>
+        </div>
+        <div class="room-body">
+          <div class="room-meta-top">
+            <span class="room-capacity">👥 2-3 Guests</span>
+            <span class="room-size">📐 300 sq.ft</span>
+            <span class="room-bed">🛏️ King Bed + Luxury Linen</span>
+          </div>
+          <h3 class="room-name">AC Luxury Mountain Room</h3>
+          <p class="room-summary">
+            All-weather climate-controlled room (Hot & Cold AC). Features bright designer accent walls, geometric LED false ceiling, plush king bed, full dressing wardrobe, seating table with chairs, flat screen TV, and panoramic mountain views.
+          </p>
+          <div class="room-perks">
+            <span class="perk-tag">✓ All-Weather Hot & Cold AC</span>
+            <span class="perk-tag">✓ Designer LED False Ceiling</span>
+            <span class="perk-tag">✓ King Bed & Warm Floral Quilts</span>
+            <span class="perk-tag">✓ Mirror Dressing Wardrobe</span>
+            <span class="perk-tag">✓ Seating Table & Chairs</span>
+            <span class="perk-tag">✓ Free High-Speed Wi-Fi</span>
+          </div>
+          <div class="room-card-actions">
+            <button class="btn-card-book" onclick="quickSelectRoom('AC Luxury Mountain Room', 2200)">
+              <span>Reserve AC Room</span>
+            </button>
+            <a href="https://wa.me/919317901692?text=Hi%20Hotel%20Gangadhar,%20I%20want%20to%20book%20the%20AC%20Room%20(₹2,200/night)." target="_blank" class="btn-card-wa" title="WhatsApp Inquiry">
+              💬 WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 5: GASTRONOMY & HIMACHALI DINING -->
+  <!-- ========================================================= -->
+  <section id="dining" class="dining-section">
+    <div class="dining-container">
+      <div class="dining-text-content" data-reveal="left">
+        <div class="section-eyebrow">YUMMY MOUNTAIN MEALS</div>
+        <h2 class="section-title">Fresh Himachali & North Indian Flavours</h2>
+        <p class="body-text">
+          Our in-house dining is celebrated by guests for its hearty, delicious food. Enjoy authentic Himachali Madra, comforting dals, hot butter rotis, fresh paneer dishes, and steaming Pahadi ginger tea.
+        </p>
+        
+        <div class="review-quote-box" data-reveal="zoom" data-stagger="1">
+          <div class="quote-stars">★★★★★</div>
+          <p class="quote-text">“Meal served was yummy 😋😋. Freshly prepared, very tasty, and the staff was extremely helpful!”</p>
+          <span class="quote-src">— Google 5-Star Review</span>
+        </div>
+
+        <div class="dining-highlights-grid">
+          <div class="dining-item" data-reveal="zoom" data-stagger="1">
+            <span class="dish-emoji">🍲</span>
+            <div>
+              <strong>Himachali Chamba Madra</strong>
+              <small>Slow-cooked in rich yogurt gravy & spices</small>
+            </div>
+          </div>
+          <div class="dining-item" data-reveal="zoom" data-stagger="2">
+            <span class="dish-emoji">🫓</span>
+            <div>
+              <strong>Fresh Tandoori & Hot Rotis</strong>
+              <small>Hot flatbreads served straight from the flame</small>
+            </div>
+          </div>
+          <div class="dining-item" data-reveal="zoom" data-stagger="3">
+            <span class="dish-emoji">☕</span>
+            <div>
+              <strong>Pahadi Masala Tea & Coffee</strong>
+              <small>Fresh ginger cardamom tea with mountain snacks</small>
+            </div>
+          </div>
+          <div class="dining-item" data-reveal="zoom" data-stagger="4">
+            <span class="dish-emoji">🛎️</span>
+            <div>
+              <strong>In-Room Dining Service</strong>
+              <small>Hot food delivered right to your bedroom</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dining-image-content" data-reveal="right">
+        <div class="dining-frame">
+          <img src="assets/images/himachali-dining.jpg" alt="Himachali dining feast at Hotel Gangadhar Chamba" loading="lazy">
+          <div class="dining-glass-card parallax-badge">
+            <span class="tag-live">FRESHLY PREPARED</span>
+            <strong>Breakfast • Lunch • Dinner</strong>
+            <small>7:00 AM – 10:30 PM</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 6: SIGHTSEEING & HIMALAYAN EXCURSIONS -->
+  <!-- ========================================================= -->
+  <section id="excursions" class="adventure-section">
+    <div class="adventure-banner" data-reveal>
+      <img src="assets/images/chamba-valley.jpg" alt="Scenic mountain valley and Himalayan views from Chamba" class="adventure-bg" loading="lazy">
+      <div class="adventure-gradient"></div>
+      
+      <div class="adventure-content">
+        <div class="section-eyebrow text-gold">SCENIC SIGHTSEEING // CHAMBA VALLEY</div>
+        <h2 class="adventure-title">Explore the Wonders of Himachal</h2>
+        <p class="adventure-lead">
+          Hotel Gangadhar is perfectly situated on Chamba-Pathankot Road, giving you effortless driving access to the region’s most famous lakes, pine meadows, and historic temples.
+        </p>
+
+        <div class="adventure-features">
+          <div class="adv-feat-pill" data-reveal="zoom" data-stagger="1">
+            <span class="adv-icon">🌲</span>
+            <div>
+              <strong>Khajjiar Meadows</strong>
+              <small>Just 24 km (45 min drive)</small>
+            </div>
+          </div>
+          <div class="adv-feat-pill" data-reveal="zoom" data-stagger="2">
+            <span class="adv-icon">🚤</span>
+            <div>
+              <strong>Chamera Lake Boating</strong>
+              <small>Just 30 km (50 min drive)</small>
+            </div>
+          </div>
+          <div class="adv-feat-pill" data-reveal="zoom" data-stagger="3">
+            <span class="adv-icon">🚗</span>
+            <div>
+              <strong>Highway Convenience</strong>
+              <small>Easy access & free parking</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="adventure-cta-group" data-reveal="fade" data-stagger="4">
+          <a href="#book-calculator" class="btn-adv-book">
+            <span>Book Your Stay in Chamba</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="tel:+919317901692" class="btn-adv-call">Call Front Desk: 9317901692</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nearby Excursions Grid -->
+    <div class="excursions-container">
+      <h3 class="excursions-heading" data-reveal>Top Sightseeing Destinations Near Hotel Gangadhar</h3>
+      <div class="excursions-grid">
+        <div class="excursion-card" data-reveal="zoom" data-stagger="1">
+          <div class="exc-dist">24 KM (45 MIN)</div>
+          <h4>🌲 Khajjiar — Mini Switzerland</h4>
+          <p>Lush cedar pine meadows, saucer lake, and horseback riding through alpine hills.</p>
+        </div>
+        <div class="excursion-card" data-reveal="zoom" data-stagger="2">
+          <div class="exc-dist">30 KM (50 MIN)</div>
+          <h4>🚤 Chamera Lake & Dam</h4>
+          <p>Speed boating, kayaking, and emerald waters surrounded by steep Himalayan cliffs.</p>
+        </div>
+        <div class="excursion-card" data-reveal="zoom" data-stagger="3">
+          <div class="exc-dist">10 KM (15 MIN)</div>
+          <h4>🏛️ Laxmi Narayan Temples</h4>
+          <p>Historic 10th-century Shikhara temples built by Raja Sahil Varman in Chamba town.</p>
+        </div>
+        <div class="excursion-card" data-reveal="zoom" data-stagger="4">
+          <div class="exc-dist">52 KM (1.5 HRS)</div>
+          <h4>🏞️ Dalhousie Hill Station</h4>
+          <p>Colonial architecture, Dainkund Peak views, and scenic pine-forested nature walks.</p>
+        </div>
+      </div>
+
+      <!-- One-Click Digital Travel Brochure & Route Map Callout -->
+      <div class="brochure-callout-card" data-reveal="zoom" data-stagger="2">
+        <div class="brochure-callout-content">
+          <div class="brochure-icon-wrap">📄</div>
+          <div class="brochure-callout-text">
+            <span class="brochure-tag">OFFICIAL DIGITAL GUIDE • PDF</span>
+            <h4 class="brochure-title">Download 1-Click Travel Brochure & Chamba Route Map</h4>
+            <p class="brochure-desc">
+              Get an instant, offline printable travel sheet featuring our AC & Non-AC room rates, in-house Pahadi food menu highlights, contact numbers, and precise driving distances to Khajjiar, Dalhousie, and Chamera Lake.
+            </p>
+          </div>
+        </div>
+        <div class="brochure-callout-actions">
+          <a href="assets/docs/Hotel_Gangadhar_Travel_Brochure.pdf" download="Hotel_Gangadhar_Travel_Brochure.pdf" class="btn-brochure-dl" title="Download Brochure PDF">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            <span>Download PDF (800 KB)</span>
+          </a>
+          <button type="button" class="btn-brochure-preview" id="preview-brochure-btn">
+            <span>👁️ View On-Screen</span>
+          </button>
+          <a href="https://wa.me/919317901692?text=Hi%20Hotel%20Gangadhar,%20please%20send%20me%20your%20digital%20brochure%20and%20room%20tariff." target="_blank" class="btn-brochure-wa">
+            <span>💬 Send via WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 7: HOTEL AMENITIES -->
+  <!-- ========================================================= -->
+  <section id="amenities" class="amenities-section">
+    <div class="section-header" data-reveal>
+      <div class="section-eyebrow">CONVENIENCES & COMFORT</div>
+      <h2 class="section-title">Full Amenities at Hotel Gangadhar</h2>
+      <p class="section-desc">
+        All essential hotel facilities to make your stay in Chamba smooth, relaxing, and hassle-free.
+      </p>
+    </div>
+
+    <div class="amenities-grid">
+      <div class="amenity-card" data-reveal="zoom" data-stagger="1">
+        <div class="amenity-icon">❄️/🔥</div>
+        <h3 class="amenity-title">Hot & Cold All-Weather AC</h3>
+        <p class="amenity-text">Climate-controlled heating and cooling in AC rooms for cozy winter nights and refreshing summer stays.</p>
+      </div>
+
+      <div class="amenity-card" data-reveal="zoom" data-stagger="2">
+        <div class="amenity-icon">📶</div>
+        <h3 class="amenity-title">Free High-Speed Wi-Fi</h3>
+        <p class="amenity-text">Stay connected with dependable internet across all rooms and lounge areas for work or streaming.</p>
+      </div>
+
+      <div class="amenity-card" data-reveal="zoom" data-stagger="3">
+        <div class="amenity-icon">🅿️</div>
+        <h3 class="amenity-title">Free Highway Parking</h3>
+        <p class="amenity-text">Spacious private on-premises parking directly off Chamba-Pathankot Road for cars, SUVs, and bikes.</p>
+      </div>
+
+      <div class="amenity-card" data-reveal="zoom" data-stagger="4">
+        <div class="amenity-icon">🚿</div>
+        <h3 class="amenity-title">24/7 Hot Running Water</h3>
+        <p class="amenity-text">Dedicated geysers in attached bathrooms ensuring comforting hot running water around the clock.</p>
+      </div>
+
+      <div class="amenity-card" data-reveal="zoom" data-stagger="1">
+        <div class="amenity-icon">🍽️</div>
+        <h3 class="amenity-title">Fresh Himachali Restaurant</h3>
+        <p class="amenity-text">Delicious freshly cooked breakfast, lunch, and dinner served in the dining hall or in your room.</p>
+      </div>
+
+      <div class="amenity-card" data-reveal="zoom" data-stagger="2">
+        <div class="amenity-icon">🧺</div>
+        <h3 class="amenity-title">Laundry & Baggage Service</h3>
+        <p class="amenity-text">Prompt laundry service and safe luggage storage for travelers exploring nearby mountain trails.</p>
+      </div>
+
+      <div class="amenity-card" data-reveal="zoom" data-stagger="3">
+        <div class="amenity-icon">💼</div>
+        <h3 class="amenity-title">Business & Travel Desk</h3>
+        <p class="amenity-text">Local travel assistance, taxi bookings to Khajjiar/Dalhousie, and regional sightseeing guidance.</p>
+      </div>
+
+      <div class="amenity-card" data-reveal="zoom" data-stagger="4">
+        <div class="amenity-icon">✨</div>
+        <h3 class="amenity-title">Festival & Night Illumination</h3>
+        <p class="amenity-text">Warm glowing lights and welcoming front desk open 24/7 along the mountain route.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 8: 100% REAL PHOTO GALLERY -->
+  <!-- ========================================================= -->
+  <section id="gallery" class="gallery-section">
+    <div class="section-header" data-reveal>
+      <div class="section-eyebrow">100% REAL PHOTOGRAPHY</div>
+      <h2 class="section-title">Real Photos of Hotel Gangadhar</h2>
+      <p class="section-desc">
+        Click any photo to view full size. All photos below represent the actual rooms, building, and facilities at Tadoli, Chamba.
+      </p>
+    </div>
+
+    <!-- Gallery Filter Chips -->
+    <div class="gallery-filters" data-reveal data-stagger="1">
+      <button class="gal-filter active" data-filter="all">All Real Photos</button>
+      <button class="gal-filter" data-filter="exterior">Real Exterior & Night</button>
+      <button class="gal-filter" data-filter="rooms">Real Rooms (AC & Non-AC)</button>
+      <button class="gal-filter" data-filter="dining">Food & Scenic Views</button>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- 1. Real Day Exterior -->
+      <div class="gal-item" data-category="exterior" data-reveal="zoom" data-stagger="1" onclick="openLightbox('assets/images/real-exterior-day.webp', 'Real Photo: Hotel Gangadhar 4-Story Exterior on Chamba-Pathankot Road')">
+        <img src="assets/images/real-exterior-day.webp" alt="Real Hotel Gangadhar exterior building in Chamba" loading="lazy">
+        <div class="gal-hover-overlay"><span>🔍 Real Exterior (Day)</span></div>
+      </div>
+
+      <!-- 2. Real Night Exterior -->
+      <div class="gal-item" data-category="exterior" data-reveal="zoom" data-stagger="2" onclick="openLightbox('assets/images/real-exterior-night.webp', 'Real Photo: Hotel Gangadhar Illuminated at Night with Festive Lights & Sign')">
+        <img src="assets/images/real-exterior-night.webp" alt="Real Hotel Gangadhar night illumination" loading="lazy">
+        <div class="gal-hover-overlay"><span>🔍 Real Night Glow</span></div>
+      </div>
+
+      <!-- 3. Real Orange Suite -->
+      <div class="gal-item" data-category="rooms" data-reveal="zoom" data-stagger="3" onclick="openLightbox('assets/images/real-room-orange.webp', 'Real Photo: AC Room with Designer Orange Stripes & False Ceiling')">
+        <img src="assets/images/real-room-orange.webp" alt="Real orange designer room" loading="lazy">
+        <div class="gal-hover-overlay"><span>🔍 AC Room (Orange)</span></div>
+      </div>
+
+      <!-- 4. Real Blue Suite -->
+      <div class="gal-item" data-category="rooms" data-reveal="zoom" data-stagger="4" onclick="openLightbox('assets/images/real-room-blue.webp', 'Real Photo: Royal Blue Suite with Ambient Cove Lighting Ceiling Panels')">
+        <img src="assets/images/real-room-blue.webp" alt="Real blue executive suite" loading="lazy">
+        <div class="gal-hover-overlay"><span>🔍 Royal Blue Suite</span></div>
+      </div>
+
+      <!-- 5. Real Coffee/Valley Room -->
+      <div class="gal-item" data-category="rooms" data-reveal="zoom" data-stagger="1" onclick="openLightbox('assets/images/real-room-coffee.webp', 'Real Photo: Non-AC Room Window View to Terraced Green Himalayan Fields')">
+        <img src="assets/images/real-room-coffee.webp" alt="Real room with field view" loading="lazy">
+        <div class="gal-hover-overlay"><span>🔍 Non-AC Valley Room</span></div>
+      </div>
+
+      <!-- 6. Real Chocolate Room -->
+      <div class="gal-item" data-category="rooms" data-reveal="zoom" data-stagger="2" onclick="openLightbox('assets/images/real-room-chocolate.webp', 'Real Photo: Double Bed with Chocolate Geometric Wall & Wardrobe')">
+        <img src="assets/images/real-room-chocolate.webp" alt="Real chocolate bedroom" loading="lazy">
+        <div class="gal-hover-overlay"><span>🔍 Chocolate Double Room</span></div>
+      </div>
+
+      <!-- 7. Real Emerald Room -->
+      <div class="gal-item" data-category="rooms" data-reveal="zoom" data-stagger="3" onclick="openLightbox('assets/images/real-room-emerald.webp', 'Real Photo: Emerald Green Room with Geometric Accent Wall & Mirrored Wardrobe')">
+        <img src="assets/images/real-room-emerald.webp" alt="Real emerald green room" loading="lazy">
+        <div class="gal-hover-overlay"><span>🔍 Emerald Green Room</span></div>
+      </div>
+
+      <!-- 8. Real Mustard Suite -->
+      <div class="gal-item" data-category="rooms" data-reveal="zoom" data-stagger="4" onclick="openLightbox('assets/images/real-room-mustard.webp', 'Real Photo: Cozy Mustard Room with Seating Chairs, Coffee Table & Bath')">
+        <img src="assets/images/real-room-mustard.webp" alt="Real mustard room with chairs" loading="lazy">
+        <div class="gal-hover-overlay"><span>🔍 Mustard Room & Lounge</span></div>
+      </div>
+
+      <!-- 9. Real Green Cove Ceiling -->
+      <div class="gal-item" data-category="rooms" data-reveal="zoom" data-stagger="1" onclick="openLightbox('assets/images/real-room-green-cove.webp', 'Real Photo: Green Cove-Lit Ceiling Room with Panoramic Mountain Window')">
+        <img src="assets/images/real-room-green-cove.webp" alt="Real green cove ceiling room" loading="lazy">
+        <div class="gal-hover-overlay"><span>🔍 Green Cove Room</span></div>
+      </div>
+
+      <!-- 10. Dining Feast -->
+      <div class="gal-item" data-category="dining" data-reveal="zoom" data-stagger="2" onclick="openLightbox('assets/images/himachali-dining.jpg', 'Authentic Himachali Food & Mountain Dining')">
+        <img src="assets/images/himachali-dining.jpg" alt="Himachali Dining" loading="lazy">
+        <div class="gal-hover-overlay"><span>🔍 Fresh Meals</span></div>
+      </div>
+
+      <!-- 11. Chamba Valley -->
+      <div class="gal-item" data-category="dining" data-reveal="zoom" data-stagger="3" onclick="openLightbox('assets/images/chamba-valley.jpg', 'Scenic Chamba Valley & Chamera Lake')">
+        <img src="assets/images/chamba-valley.jpg" alt="Chamba Valley View" loading="lazy">
+        <div class="gal-hover-overlay"><span>🔍 Chamba Valley</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="lightbox-modal" onclick="closeLightbox(event)">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close Lightbox">✕</button>
+      <img id="lightbox-img" src="" alt="Enlarged view">
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 9: GUEST REVIEWS & 4.9★ RATING SHOWCASE -->
+  <!-- ========================================================= -->
+  <section id="reviews" class="reviews-section">
+    <div class="reviews-container">
+      <div class="reviews-header" data-reveal>
+        <div class="rating-overview" data-reveal="left">
+          <div class="big-score">4.9</div>
+          <div class="score-meta">
+            <div class="stars-gold">★★★★★</div>
+            <div class="review-count">99+ Google Verified Reviews</div>
+          </div>
+        </div>
+        <div class="reviews-title-block" data-reveal="right">
+          <div class="section-eyebrow">AUTHENTIC FEEDBACK</div>
+          <h2 class="section-title">Verified Reviews From Real Guests</h2>
+          <div class="reviews-external-links">
+            <a href="https://maps.google.com/maps?q=Hotel+Gangadhar+Chamba+Tadoli" target="_blank" class="review-portal-pill google" title="View on Google Maps">
+              <span>🌟 Google Maps (4.9 ★)</span>
+            </a>
+            <a href="https://www.justdial.com/Chamba-Himachal-Pradesh/Hotel-Gangadhar-Parel/9999P1899-1899-230528145229-U6I8_BZDET" target="_blank" class="review-portal-pill justdial" title="View on Justdial">
+              <span>🔍 Justdial Verified</span>
+            </a>
+            <a href="https://www.booking.com/Share-kkcbTOy" target="_blank" class="review-portal-pill booking" title="View on Booking.com">
+              <span>🏨 Booking.com</span>
+            </a>
+            <a href="https://www.agoda.com/hotel-gangadhar/hotel/chamba-hp-in.html" target="_blank" class="review-portal-pill agoda" title="View on Agoda">
+              <span>🌏 Agoda</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial Slider -->
+      <div class="testimonials-slider-wrap" data-reveal="zoom">
+        <div class="testimonials-track" id="testimonial-track">
+          
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Every things is best: Rooms, Services, Location, Staff. The view from the room window and the hospitality was fantastic."</p>
+            <div class="testi-author">
+              <div class="author-avatar">RG</div>
+              <div>
+                <strong>Rohit Goyal</strong>
+                <small>Family Stay • Google Verified</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Meal served was yummy 😋😋. Very clean budget hotel with bright, colorful interiors and very helpful staff. Hot rotis were fresh and delicious!"</p>
+            <div class="testi-author">
+              <div class="author-avatar">PS</div>
+              <div>
+                <strong>Pooja Sharma</strong>
+                <small>Solo Traveler • Google Verified</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Good room, good service, I love Chamba! Location right on the highway makes it so easy for parking and traveling."</p>
+            <div class="testi-author">
+              <div class="author-avatar">AK</div>
+              <div>
+                <strong>Amit Kumar</strong>
+                <small>Road Trip • Google Verified</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Stayed in the AC room during our Himachal trip. The heating was great, hot water was 24 hours, and the food was super tasty. Truly 5 stars!"</p>
+            <div class="testi-author">
+              <div class="author-avatar">VS</div>
+              <div>
+                <strong>Vikas Singh</strong>
+                <small>Family Trip • Google Verified</small>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+          <button class="slider-btn prev" id="testi-prev" aria-label="Previous review">←</button>
+          <div class="slider-dots" id="testi-dots"></div>
+          <button class="slider-btn next" id="testi-next" aria-label="Next review">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 10: INTERACTIVE INSTANT BOOKING & RATE CALCULATOR -->
+  <!-- ========================================================= -->
+  <section id="book-calculator" class="booking-section">
+    <div class="booking-card-wrapper" data-reveal="zoom">
+      <div class="booking-header" data-reveal>
+        <div class="section-eyebrow text-gold">DIRECT HOTEL RESERVATION</div>
+        <h2 class="section-title">Calculate Rate & Book Instantly</h2>
+        <p class="section-desc">
+          Honest rates from ₹1,000 to ₹3,000 for AC and Non-AC rooms. Book directly via WhatsApp or Phone for best price guarantee.
+        </p>
+      </div>
+
+      <div class="booking-calculator-grid">
+        <!-- Form Inputs -->
+        <div class="calculator-form">
+          
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="check-in">📅 Check-In Date</label>
+              <input type="date" id="check-in" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label for="check-out">📅 Check-Out Date</label>
+              <input type="date" id="check-out" class="form-input" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="room-select">🏨 Select Room Category</label>
+            <select id="room-select" class="form-input">
+              <option value="1200" data-name="Non-AC Mountain Room">Non-AC Mountain Room — ₹1,200/night</option>
+              <option value="2200" data-name="AC Luxury Mountain Room" selected>AC Luxury Mountain Room (Hot & Cold) — ₹2,200/night</option>
+            </select>
+          </div>
+
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="guests-count">👥 Number of Guests</label>
+              <select id="guests-count" class="form-input">
+                <option value="1">1 Adult</option>
+                <option value="2" selected>2 Adults</option>
+                <option value="3">3 Adults (+₹400 extra bed)</option>
+                <option value="4">4 Adults (+₹800 extra bed)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="rooms-count">🚪 Number of Rooms</label>
+              <select id="rooms-count" class="form-input">
+                <option value="1" selected>1 Room</option>
+                <option value="2">2 Rooms</option>
+                <option value="3">3 Rooms</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="add-breakfast">
+              <span>Add Fresh Breakfast (₹150 / person / day)</span>
+            </label>
+          </div>
+
+          <div class="form-group">
+            <label for="guest-name">👤 Your Name (Optional)</label>
+            <input type="text" id="guest-name" class="form-input" placeholder="e.g. Rahul Sharma">
+          </div>
+
+        </div>
+
+        <!-- Live Estimate Summary Card -->
+        <div class="calculator-summary">
+          <div class="summary-card-inner">
+            <h3 class="summary-title">Reservation Estimate</h3>
+            
+            <div class="summary-row">
+              <span class="s-label">Selected Room</span>
+              <span class="s-val" id="sum-room-name">AC Luxury Mountain Room</span>
+            </div>
+            <div class="summary-row">
+              <span class="s-label">Duration</span>
+              <span class="s-val" id="sum-nights">1 Night</span>
+            </div>
+            <div class="summary-row">
+              <span class="s-label">Guests & Rooms</span>
+              <span class="s-val" id="sum-guests-rooms">2 Guests • 1 Room</span>
+            </div>
+            <div class="summary-row">
+              <span class="s-label">Base Room Total</span>
+              <span class="s-val" id="sum-base-price">₹2,200</span>
+            </div>
+            <div class="summary-row" id="sum-addon-row" style="display: none;">
+              <span class="s-label">Add-ons (Breakfast)</span>
+              <span class="s-val" id="sum-addon-price">₹0</span>
+            </div>
+            <div class="summary-row taxes">
+              <span class="s-label">Taxes & GST</span>
+              <span class="s-val text-green">INCLUDED</span>
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="summary-total-row">
+              <span class="total-label">Estimated Total:</span>
+              <span class="total-amount text-gold" id="sum-grand-total">₹2,200</span>
+            </div>
+
+            <div class="booking-action-buttons">
+              <a href="#" id="wa-booking-btn" target="_blank" class="btn-book-wa">
+                <span>💬 Book Instantly via WhatsApp</span>
+              </a>
+              <a href="tel:+919317901692" class="btn-book-call">
+                <span>📞 Call Hotel Front Desk: 9317901692</span>
+              </a>
+            </div>
+
+            <div class="partner-portals">
+              <span class="partner-label">Also listed on verified booking & travel portals:</span>
+              <div class="partner-links">
+                <a href="https://www.booking.com/Share-kkcbTOy" target="_blank" class="partner-pill booking" title="Book on Booking.com">
+                  🏨 Booking.com
+                </a>
+                <a href="https://www.agoda.com/hotel-gangadhar/hotel/chamba-hp-in.html" target="_blank" class="partner-pill agoda" title="Book on Agoda">
+                  🌏 Agoda
+                </a>
+                <a href="https://maps.google.com/maps?q=Hotel+Gangadhar+Chamba+Tadoli" target="_blank" class="partner-pill google" title="View on Google Maps">
+                  📍 Google Maps
+                </a>
+                <a href="https://www.justdial.com/Chamba-Himachal-Pradesh/Hotel-Gangadhar-Parel/9999P1899-1899-230528145229-U6I8_BZDET" target="_blank" class="partner-pill justdial" title="View on Justdial">
+                  🔍 Justdial
+                </a>
+              </div>
+            </div>
+
+            <div class="summary-guarantee">
+              🔒 Direct Property Booking • No Extra Commission • Instant Confirmation
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 11: LOCATION & MAP -->
+  <!-- ========================================================= -->
+  <section id="location" class="location-section">
+    <div class="location-container">
+      <div class="location-info-col" data-reveal="left">
+        <div class="section-eyebrow">LOCATION & DIRECTIONS</div>
+        <h2 class="section-title">Convenient Highway Access</h2>
+        <p class="body-text">
+          Hotel Gangadhar is located directly on Chamba - Pathankot Road in Tadoli, Udaipur Khas. No narrow mountain alleys—drive straight into our private parking area.
+        </p>
+
+        <div class="address-card" data-reveal="zoom" data-stagger="1">
+          <div class="addr-icon">📍</div>
+          <div>
+            <strong>Hotel Gangadhar</strong>
+            <p>Chamba - Pathankot Rd, Tadoli, Udaipur Khas, Himachal Pradesh 176314, India</p>
+          </div>
+        </div>
+
+        <div class="distances-grid">
+          <div class="dist-box" data-reveal="zoom" data-stagger="1">
+            <span class="d-city">Pathankot Railway Station</span>
+            <span class="d-km">110 KM (3.5 hrs drive)</span>
+          </div>
+          <div class="dist-box" data-reveal="zoom" data-stagger="2">
+            <span class="d-city">Khajjiar (Mini Switzerland)</span>
+            <span class="d-km">24 KM (45 mins drive)</span>
+          </div>
+          <div class="dist-box" data-reveal="zoom" data-stagger="3">
+            <span class="d-city">Chamba Main Chowk</span>
+            <span class="d-km">10 KM (15 mins drive)</span>
+          </div>
+          <div class="dist-box" data-reveal="zoom" data-stagger="4">
+            <span class="d-city">Dalhousie</span>
+            <span class="d-km">52 KM (1.5 hrs drive)</span>
+          </div>
+        </div>
+
+        <div class="directions-actions" data-reveal="fade" data-stagger="4">
+          <a href="https://maps.google.com/maps?q=Hotel+Gangadhar+Chamba+Tadoli" target="_blank" class="btn-directions">
+            <span>🗺️ Open in Google Maps</span>
+          </a>
+          <a href="tel:+919317901692" class="btn-call-nav">
+            <span>Call For Route Help</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="location-map-col" data-reveal="right">
+        <div class="map-embed-frame">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d108253.25752391216!2d76.0468388972656!3d32.553457199999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391cbf006138e483%3A0xe6ca8e049c42bb9c!2sHotel%20Gangadhar!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Hotel Gangadhar Google Map Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 12: LUXURY FOOTER -->
+  <!-- ========================================================= -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      
+      <div class="footer-col brand-col">
+        <div class="footer-logo">
+          <div class="brand-crest footer-crest">
+            <img src="assets/images/logo.png" alt="Hotel Gangadhar Official Logo" class="footer-logo-img">
+          </div>
+          <div>
+            <span class="footer-title">HOTEL GANGADHAR</span>
+            <span class="footer-sub">TADOLI • CHAMBA • HIMACHAL PRADESH</span>
+          </div>
+        </div>
+        <p class="footer-tagline">
+          Clean, bright, and hospitable mountain hotel with 10 comfortable AC & Non-AC rooms in Tadoli, Chamba, Himachal Pradesh.
+        </p>
+        <div class="footer-social-links">
+          <a href="https://www.instagram.com/hotel_gangadhar/" target="_blank" class="social-link" title="Instagram @hotel_gangadhar">
+            📸 @hotel_gangadhar
+          </a>
+          <a href="https://wa.me/919317901692" target="_blank" class="social-link" title="WhatsApp Concierge">
+            💬 WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-head">Quick Links</h4>
+        <ul class="footer-nav">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#story">Real Property Story</a></li>
+          <li><a href="#suites">AC & Non-AC Rooms</a></li>
+          <li><a href="#dining">Himachali Restaurant</a></li>
+          <li><a href="#excursions">Regional Sightseeing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-head">Verified Listings</h4>
+        <ul class="footer-nav">
+          <li><a href="https://www.booking.com/Share-kkcbTOy" target="_blank" rel="noopener">🏨 Booking.com</a></li>
+          <li><a href="https://www.agoda.com/hotel-gangadhar/hotel/chamba-hp-in.html" target="_blank" rel="noopener">🌏 Agoda</a></li>
+          <li><a href="https://maps.google.com/maps?q=Hotel+Gangadhar+Chamba+Tadoli" target="_blank" rel="noopener">📍 Google Maps (4.9★)</a></li>
+          <li><a href="https://www.justdial.com/Chamba-Himachal-Pradesh/Hotel-Gangadhar-Parel/9999P1899-1899-230528145229-U6I8_BZDET" target="_blank" rel="noopener">🔍 Justdial Verified</a></li>
+          <li><a href="https://www.instagram.com/hotel_gangadhar/" target="_blank" rel="noopener">📸 Official Instagram</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col contact-col">
+        <h4 class="footer-head">Direct Contact</h4>
+        <p class="contact-line"><strong>📞 Phone:</strong> <a href="tel:+919317901692">+91 9317901692</a></p>
+        <p class="contact-line"><strong>💬 WhatsApp:</strong> <a href="https://wa.me/919317901692">+91 9317901692</a></p>
+        <p class="contact-line"><strong>📍 Location:</strong> Chamba - Pathankot Rd, Tadoli, Udaipur Khas, HP 176314</p>
+        <p class="contact-line"><strong>⭐ Rating:</strong> 4.9 ★ (99 Google Reviews)</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <span>© <span id="cur-year">2026</span> Hotel Gangadhar. All rights reserved.</span>
+        <span>Tadoli, Chamba, Himachal Pradesh 🏔️</span>
+      </div>
+    </div>
+  </footer>
+  </main>
+
+  <!-- Sticky Floating Mobile Action Bar -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+919317901692" class="mob-bar-btn call">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.44-5.15-3.75-6.59-6.59l1.97-1.57c.29-.29.38-.72.24-1.01A11.36 11.36 0 0 1 8.56 4.3c0-.55-.45-1-1-1H4.03c-.55 0-1 .45-1 1 0 9.39 7.64 17.03 17.03 17.03.55 0 1-.45 1-1v-3.53c0-.55-.45-1-.99-1.02z"/></svg>
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/919317901692?text=Hi%20Hotel%20Gangadhar,%20I%20want%20to%20inquire%20about%20room%20availability." target="_blank" class="mob-bar-btn whatsapp">
+      <span>💬 WhatsApp</span>
+    </a>
+    <a href="#book-calculator" class="mob-bar-btn book">
+      <span>Reserve (₹1k-3k)</span>
+    </a>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- DIGITAL TRAVEL BROCHURE & ROUTE GUIDE MODAL -->
+  <!-- ========================================================= -->
+  <div class="brochure-modal" id="brochure-modal">
+    <div class="brochure-modal-overlay" id="brochure-modal-backdrop"></div>
+    <div class="brochure-modal-dialog">
+      <button class="brochure-modal-close" id="close-brochure-modal" aria-label="Close Digital Brochure">&times;</button>
+      
+      <!-- Top Action Bar -->
+      <div class="brochure-sheet-top-bar">
+        <div class="sheet-badge">OFFICIAL 2026 DIGITAL BROCHURE</div>
+        <div class="sheet-actions">
+          <a href="assets/docs/Hotel_Gangadhar_Travel_Brochure.pdf" download="Hotel_Gangadhar_Travel_Brochure.pdf" class="btn-sheet-dl">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            <span>Download PDF</span>
+          </a>
+          <button type="button" class="btn-sheet-print" id="print-brochure-trigger">
+            <span>🖨️ Print Sheet</span>
+          </button>
+          <a href="https://wa.me/919317901692?text=Hi%20Hotel%20Gangadhar,%20please%20send%20me%20your%20digital%20brochure%20and%20room%20tariff." target="_blank" class="btn-sheet-wa">
+            <span>💬 WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Printable Sheet Content -->
+      <div class="brochure-sheet-container" id="printable-brochure-area">
+        
+        <!-- Sheet Header -->
+        <div class="sheet-header">
+          <div class="sheet-logo-group">
+            <img src="assets/images/logo.png" alt="Hotel Gangadhar Monogram Logo" class="sheet-logo-img">
+            <div>
+              <h2 class="sheet-title">HOTEL GANGADHAR</h2>
+              <div class="sheet-tagline">AUTHENTIC HIMALAYAN HOSPITALITY & SCENIC RETREAT</div>
+              <div class="sheet-meta-line">📍 Tadoli, Udaipur Khas, Chamba - Pathankot Rd, Chamba (HP) 176314</div>
+            </div>
+          </div>
+          <div class="sheet-contact-card">
+            <div class="sheet-rating">⭐ 4.9 / 5.0 (99+ Reviews)</div>
+            <div class="sheet-phone">📞 +91 9317901692</div>
+            <div class="sheet-wa">💬 WhatsApp Available</div>
+          </div>
+        </div>
+
+        <div class="sheet-divider"></div>
+
+        <!-- Property Overview -->
+        <p class="sheet-intro">
+          Hotel Gangadhar is a modern 4-story mountain-view property situated along the Chamba - Pathankot Road in Tadoli, Chamba. Featuring 10 pristine AC and Non-AC guest rooms, delicious in-house Himachali dining, 24/7 hot running water, and private highway parking directly on site.
+        </p>
+
+        <!-- Room Tariffs Table -->
+        <div class="sheet-section-title">🛏️ ROOM CATEGORIES & TARIFFS</div>
+        <table class="sheet-table">
+          <thead>
+            <tr>
+              <th>Room Category</th>
+              <th>Features & Inclusions</th>
+              <th style="text-align: right;">Nightly Rate</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong>AC Luxury Mountain Room</strong><br>
+                <small class="text-muted">Hot & Cold Climate Control</small>
+              </td>
+              <td>
+                • Split AC with winter heating & summer cooling<br>
+                • King double bed with clean warm quilts<br>
+                • Attached modern bath with 24/7 hot geyser water<br>
+                • Smart LED TV, High-speed Wi-Fi & scenic window view
+              </td>
+              <td style="text-align: right; white-space: nowrap;">
+                <span class="sheet-price">₹2,200</span><br>
+                <small class="text-muted">/ night + tax</small>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>Non-AC Cozy Scenic Room</strong><br>
+                <small class="text-muted">Alpine Breeze & Nature View</small>
+              </td>
+              <td>
+                • Fresh mountain air ventilation & ceiling fan<br>
+                • King double bed with fresh linens & blankets<br>
+                • Attached modern bath with 24/7 hot running water<br>
+                • Smart LED TV, High-speed Wi-Fi & terraced hill view
+              </td>
+              <td style="text-align: right; white-space: nowrap;">
+                <span class="sheet-price">₹1,200</span><br>
+                <small class="text-muted">/ night + tax</small>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- Key Amenities -->
+        <div class="sheet-section-title">✨ HOTEL AMENITIES & CONVENIENCES</div>
+        <div class="sheet-amenities-grid">
+          <div class="sheet-amenity-box">
+            <strong>🚗 Free On-Site Parking</strong>
+            <p>Spacious roadside parking on premises for cars, SUVs & bikes.</p>
+          </div>
+          <div class="sheet-amenity-box">
+            <strong>🚿 24/7 Hot Running Water</strong>
+            <p>Dedicated water geysers in all attached bathrooms.</p>
+          </div>
+          <div class="sheet-amenity-box">
+            <strong>📶 High-Speed Free Wi-Fi</strong>
+            <p>Reliable connection across all rooms and lounge areas.</p>
+          </div>
+          <div class="sheet-amenity-box">
+            <strong>🍲 In-House Restaurant</strong>
+            <p>Fresh homestyle Pahadi & North Indian food, breakfast & tea.</p>
+          </div>
+        </div>
+
+        <!-- Regional Sightseeing Distances -->
+        <div class="sheet-section-title">🗺️ REGIONAL SIGHTSEEING & DRIVING DISTANCES</div>
+        <table class="sheet-table">
+          <thead>
+            <tr>
+              <th>Destination</th>
+              <th>Distance / Time</th>
+              <th>Highlights & Experience</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Khajjiar (Mini Switzerland)</strong></td>
+              <td>24 KM (~45 mins)</td>
+              <td>Lush green cedar meadow, saucer lake, horse riding, paragliding.</td>
+            </tr>
+            <tr>
+              <td><strong>Chamba Town Chaugan & Temples</strong></td>
+              <td>10 KM (~15 mins)</td>
+              <td>10th-century Laxmi Narayan Temple, Bhuri Singh Museum & shopping.</td>
+            </tr>
+            <tr>
+              <td><strong>Chamera Lake & Dam</strong></td>
+              <td>35 KM (~1 hour)</td>
+              <td>Scenic emerald reservoir, speed boating, mountain views.</td>
+            </tr>
+            <tr>
+              <td><strong>Dalhousie Hill Station</strong></td>
+              <td>52 KM (~1.5 hours)</td>
+              <td>Dainkund Peak, pine forest walks, colonial church heritage.</td>
+            </tr>
+            <tr>
+              <td><strong>Pathankot Railway Station</strong></td>
+              <td>110 KM (~3.5 hours)</td>
+              <td>Broad-gauge railhead connecting Delhi, Chandigarh & Jammu.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- Sheet Footer -->
+        <div class="sheet-footer">
+          <div>
+            <strong>DIRECT RESERVATIONS & ROUTE GUIDANCE:</strong><br>
+            <span>Call/WhatsApp: <strong>+91 9317901692</strong> • Verified on Booking.com, Agoda & Google</span>
+          </div>
+          <div style="text-align: right;">
+            <span>Hotel Gangadhar © 2026</span><br>
+            <small class="text-muted">Tadoli, Chamba, Himachal Pradesh</small>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

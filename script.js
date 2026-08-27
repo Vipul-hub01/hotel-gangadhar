@@ -527,7 +527,7 @@ document.addEventListener('DOMContentLoaded', () => {
     waMsg += `Please confirm room availability and payment details. Thank you!`;
 
     if (waBookingBtn) {
-      waBookingBtn.href = `https://wa.me/919317901692?text=${encodeURIComponent(waMsg)}`;
+      waBookingBtn.href = `https://wa.me/917807674622?text=${encodeURIComponent(waMsg)}`;
     }
   }
 

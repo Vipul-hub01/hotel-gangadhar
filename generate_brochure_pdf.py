@@ -124,7 +124,7 @@ def create_hotel_brochure():
                     Paragraph("HOTEL GANGADHAR", style_brand_title),
                     Paragraph("AUTHENTIC HIMALAYAN HOSPITALITY & SCENIC RETREAT", style_subtitle),
                     Paragraph("<b>Location:</b> Chamba - Pathankot Rd, Tadoli, Udaipur Khas, Himachal Pradesh 176314", style_meta),
-                    Paragraph("<b>Phone / WhatsApp:</b> +91 9317901692 | <b>Rating:</b> 4.9 ★ (99+ Verified Reviews)", style_meta),
+                    Paragraph("<b>Phone / WhatsApp:</b> +91 78076 74622 | <b>Rating:</b> 4.9 ★ (99+ Verified Reviews)", style_meta),
                 ]
             ]
         ]
@@ -262,8 +262,8 @@ def create_hotel_brochure():
         [
             [
                 Paragraph("<b>HOW TO BOOK DIRECTLY:</b>", style_cell_title),
-                Paragraph("• <b>Direct Phone:</b> +91 9317901692 (Best Rates Guaranteed)", style_cell_body),
-                Paragraph("• <b>WhatsApp:</b> +91 9317901692 (Instant 24/7 Availability & Photos)", style_cell_body),
+                Paragraph("• <b>Direct Phone:</b> +91 78076 74622 (Best Rates Guaranteed)", style_cell_body),
+                Paragraph("• <b>WhatsApp:</b> +91 78076 74622 (Instant 24/7 Availability & Photos)", style_cell_body),
                 Paragraph("• <b>Online Portals:</b> Booking.com | Agoda | Google Maps | Justdial", style_cell_body),
                 Paragraph("• <b>Instagram:</b> @hotel_gangadhar", style_cell_body)
             ],

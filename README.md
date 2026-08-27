@@ -1,7 +1,7 @@
 # 🏔️ Hotel Gangadhar — Official Luxury Experience & Booking Platform
 
 > **Sanctuary of the Himalayas** • Tadoli, Udaipur Khas, Chamba - Pathankot Road, Chamba, Himachal Pradesh 176314  
-> **Google Review Score:** 4.9 ★ (99+ Verified Reviews) • **Direct Front Desk:** +91 9317901692
+> **Google Review Score:** 4.9 ★ (99+ Verified Reviews) • **Direct Front Desk:** +91 78076 74622
 
 ---
 

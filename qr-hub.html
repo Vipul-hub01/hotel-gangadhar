@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Hub & Table Tents | Hotel Gangadhar OS</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="css/tokens.css?v=7">
+  <link rel="stylesheet" href="css/customer.css?v=7">
+  <style>
+    .qr-hub-header {
+      background: #0B1C13;
+      color: #FAF7F2;
+      padding: 36px 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .qr-hub-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    .qr-tabs-row {
+      display: flex;
+      gap: 10px;
+      margin: 24px 0 0;
+      flex-wrap: wrap;
+    }
+    .qr-tab-btn {
+      padding: 8px 18px;
+      border-radius: var(--r-pill);
+      border: 1px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.08);
+      color: #FAF7F2;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .qr-tab-btn.active {
+      background: #C59B4A;
+      color: #0B1C13;
+      border-color: #C59B4A;
+    }
+    .qr-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 24px;
+      margin-top: 32px;
+    }
+    .qr-card {
+      background: #FFFFFF;
+      border-radius: 24px;
+      padding: 24px;
+      border: 1px solid rgba(20, 56, 43, 0.08);
+      box-shadow: 0 10px 30px rgba(20, 56, 43, 0.04);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transition: transform 0.2s, box-shadow 0.2s;
+      page-break-inside: avoid;
+    }
+    .qr-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 40px rgba(20, 56, 43, 0.08);
+    }
+    .qr-badge-type {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: var(--r-pill);
+      margin-bottom: 12px;
+    }
+    .qr-badge-room {
+      background: #EBF3FC;
+      color: #1D5B9E;
+    }
+    .qr-badge-table {
+      background: #E7F5ED;
+      color: #1F7A4C;
+    }
+    .qr-card-title {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      color: #14382B;
+      margin: 0 0 4px;
+    }
+    .qr-card-desc {
+      font-size: 0.82rem;
+      color: #838E89;
+      margin: 0 0 16px;
+    }
+    .qr-svg-wrap {
+      background: #FFFFFF;
+      padding: 12px;
+      border-radius: 18px;
+      border: 1px solid rgba(20, 56, 43, 0.1);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+      margin-bottom: 16px;
+    }
+    .qr-svg-wrap svg {
+      display: block;
+      width: 170px;
+      height: 170px;
+    }
+    .qr-url-pill {
+      font-family: monospace;
+      font-size: 0.74rem;
+      background: #FAF7F2;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(20,56,43,0.08);
+      color: #5A6560;
+      word-break: break-all;
+      margin-bottom: 16px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .qr-actions-row {
+      display: flex;
+      gap: 8px;
+      width: 100%;
+    }
+    .qr-actions-row .btn {
+      flex: 1;
+      font-size: 0.8rem;
+    }
+
+    /* Print Table Tents & Standees */
+    @media print {
+      body { background: #fff !important; }
+      .no-print, .top-promo-bar, .qr-hub-header, .qr-tabs-row { display: none !important; }
+      .qr-cards-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 20px !important;
+        margin: 0 !important;
+      }
+      .qr-card {
+        border: 2px solid #14382B !important;
+        box-shadow: none !important;
+        page-break-inside: avoid !important;
+        padding: 24px !important;
+      }
+      .qr-actions-row { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Portal Bar -->
+  <div class="top-promo-bar no-print">
+    <div><strong>HOTEL GANGADHAR OS</strong> • Official QR Code Generation & Table Tent Center</div>
+    <div style="display:flex;align-items:center;gap:12px;">
+      <a href="index.html" class="os-pill-link">← Customer Website</a>
+      <a href="staff.html" class="os-pill-link">🧑‍💼 Staff Operations OS</a>
+      <button type="button" id="qr-lock-now-btn" class="os-pill-link" style="background:rgba(239,68,68,0.2);color:#FCA5A5;border:1px solid rgba(239,68,68,0.4);cursor:pointer;">🔒 Lock QR Hub</button>
+    </div>
+  </div>
+
+  <!-- QR Hub PIN Security Gate -->
+  <div id="qr-lock-screen" style="min-height:85vh;display:flex;align-items:center;justify-content:center;padding:24px;">
+    <div style="background:#FFFFFF;padding:36px;border-radius:28px;max-width:440px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,0.12);border:1px solid rgba(20,56,43,0.1);text-align:center;">
+      <div style="width:60px;height:60px;background:#E7F5ED;border-radius:20px;display:inline-flex;align-items:center;justify-content:center;font-size:1.8rem;margin-bottom:16px;">
+        🔒
+      </div>
+      <h2 style="font-family:var(--font-serif);font-size:1.5rem;color:#14382B;margin:0 0 8px;">Restricted QR Hub</h2>
+      <p style="font-size:0.85rem;color:#606F67;margin:0 0 20px;line-height:1.5;">
+        This portal manages and prints active touchless QR codes for hotel rooms and dining tables. Enter Staff / Manager PIN to proceed.
+      </p>
+
+      <form id="qr-pin-form" style="display:grid;gap:14px;">
+        <div>
+          <input type="password" id="qr-pin-input" maxlength="6" placeholder="Enter Staff PIN (e.g. 1111)" style="width:100%;padding:14px;border-radius:14px;border:1.5px solid #14382B;font-size:1.2rem;text-align:center;letter-spacing:0.25em;font-weight:700;box-sizing:border-box;" required autofocus>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;padding:13px;font-size:0.95rem;font-weight:700;border-radius:14px;">
+          Unlock QR Hub →
+        </button>
+      </form>
+
+      <div style="margin-top:16px;padding-top:14px;border-top:1px solid #ECEAE4;font-size:0.75rem;color:#838E89;">
+        Authorized Staff: Reception (1111) • Rest. Mgr (8888) • Manager (2222) • Owner (7777)
+      </div>
+      <div style="margin-top:12px;">
+        <a href="index.html" style="font-size:0.82rem;color:#14382B;text-decoration:none;font-weight:600;">← Return to Customer Website</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="qr-hub-content" class="hidden">
+    <!-- QR Hub Banner -->
+    <header class="qr-hub-header no-print">
+      <div class="qr-hub-inner">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px;">
+          <div>
+            <span class="havenly-badge-pill" style="background:rgba(255,255,255,0.1);color:#FAF7F2;border-color:rgba(255,255,255,0.2);">
+              ✦ Touchless Guest Hospitality
+            </span>
+            <h1 style="font-family:var(--font-serif);font-size:2.4rem;color:#FAF7F2;margin:10px 0 6px;">
+              QR Code Hub & Print Center
+            </h1>
+            <p style="color:rgba(250,247,242,0.85);max-width:650px;font-size:0.95rem;margin:0;">
+              Every hotel room (301–405) and restaurant table (T1–T6) has an individual, dedicated QR code connected straight to the unified Hotel Gangadhar OS.
+            </p>
+          </div>
+          <div style="display:flex;gap:10px;">
+            <button type="button" class="btn btn-gold btn-pill" onclick="window.print()">
+              <span>🖨️ Print All QR Standees</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="qr-tabs-row">
+          <button type="button" class="qr-tab-btn active" data-filter="all">All QR Codes (16)</button>
+          <button type="button" class="qr-tab-btn" data-filter="rooms">🛏️ Rooms (10)</button>
+          <button type="button" class="qr-tab-btn" data-filter="tables">🍽️ Restaurant Tables (6)</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- QR Cards Grid -->
+    <main class="section" style="padding-top:20px;">
+      <div id="qr-cards-container" class="qr-cards-grid"></div>
+    </main>
+  </div>
+
+  <div id="toast-container" class="toast-container no-print"></div>
+
+  <script type="module" src="js/qr-hub.js?v=6"></script>
+</body>
+</html>

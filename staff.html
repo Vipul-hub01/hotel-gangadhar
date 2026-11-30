@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Operations OS | Hotel Gangadhar</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="css/tokens.css?v=4">
+  <link rel="stylesheet" href="css/portal.css?v=4">
+</head>
+<body>
+
+  <!-- S1: Staff Login Overlay -->
+  <div id="staff-login-screen" style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(180deg, #071710 0%, #0E251B 100%);">
+    <div style="background:#FAF7F2;padding:36px;border-radius:28px;max-width:460px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.15);" class="view-transition-in">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:20px;">
+        <img src="assets/images/logo.png" alt="Logo" style="width:48px;height:48px;border-radius:14px;background:#fff;padding:2px;box-shadow:0 4px 14px rgba(0,0,0,0.1);">
+        <div>
+          <h2 style="margin:0;font-size:1.4rem;font-family:var(--font-serif);color:#14382B;">Hotel Gangadhar Staff OS</h2>
+          <div style="font-size:0.76rem;color:#C59B4A;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;">Operations & POS Control Portal</div>
+        </div>
+      </div>
+
+      <form id="staff-login-form" style="display:grid;gap:14px;">
+        <div>
+          <label style="font-size:0.8rem;font-weight:600;color:var(--forest);">Select Staff Member / Role</label>
+          <select id="login-employee-select" style="width:100%;padding:12px 16px;border-radius:14px;border:1px solid var(--border-strong);margin-top:6px;background:#fff;font-weight:500;"></select>
+        </div>
+        <div>
+          <label style="font-size:0.8rem;font-weight:600;color:var(--forest);">Staff PIN (Demo PINs shown below)</label>
+          <input type="password" id="login-pin" placeholder="Enter 4-digit PIN (e.g. 1111)" value="1111" style="width:100%;padding:12px 16px;border-radius:14px;border:1px solid var(--border-strong);margin-top:6px;background:#fff;font-weight:600;letter-spacing:0.1em;" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;padding:13px;font-size:0.95rem;font-weight:700;margin-top:6px;">Sign In to Operations OS →</button>
+      </form>
+
+      <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border);font-size:0.76rem;color:var(--text-muted);line-height:1.6;">
+        <strong>Quick Demo PINs:</strong> Rest. Manager (8888) • Cashier (9999) • Waiter (5555) • Chef (3333) • Manager (2222) • Receptionist (1111)
+      </div>
+      <div style="margin-top:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <a href="index.html" style="font-size:0.82rem;color:var(--forest);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:4px;">← Back to Customer Website</a>
+        <a href="restaurant-pos.html" target="_blank" style="font-size:0.82rem;color:#E58B20;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:4px;">🍽️ Launch Fullscreen POS Terminal →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Staff OS Shell -->
+  <div id="staff-app-shell" class="portal-shell hidden">
+    <aside class="portal-sidebar no-print">
+      <div class="sidebar-brand">
+        <img src="assets/images/logo.png" alt="Logo">
+        <div>
+          <div class="sidebar-brand-title">GANGADHAR OS</div>
+          <div class="sidebar-brand-sub" id="sidebar-role-label">Staff Portal</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="staff-sidebar-nav">
+        <button type="button" class="nav-item active" data-view="dashboard"><span>📊 Reception Dashboard</span></button>
+        <button type="button" class="nav-item" data-view="reservations"><span>📅 Reservations</span><span class="nav-count" id="cnt-res">0</span></button>
+        <button type="button" class="nav-item" data-view="rooms"><span>🛏️ Room Board (10)</span></button>
+        <button type="button" class="nav-item" data-view="frontdesk"><span>🪪 Check-In / Checkout</span></button>
+        <button type="button" class="nav-item" data-view="pos"><span>🍽️ Restaurant POS Terminal</span></button>
+        <a href="restaurant-pos.html" target="_blank" class="nav-item" style="text-decoration:none;color:#E58B20;font-weight:700;"><span>🖥️ Dedicated POS Screen ↗</span></a>
+        <button type="button" class="nav-item" data-view="kds"><span>👨‍🍳 Kitchen Display (KDS)</span><span class="nav-count" id="cnt-kds">0</span></button>
+        <button type="button" class="nav-item" data-view="housekeeping"><span>🧹 Housekeeping</span><span class="nav-count" id="cnt-hk">0</span></button>
+        <button type="button" class="nav-item" data-view="requests"><span>🛎️ Service Requests</span><span class="nav-count" id="cnt-sr">0</span></button>
+        <button type="button" class="nav-item" data-view="maintenance"><span>🔧 Maintenance</span><span class="nav-count" id="cnt-mt">0</span></button>
+        <button type="button" class="nav-item" data-view="inventory"><span>📦 Inventory & Stock</span></button>
+        <button type="button" class="nav-item" data-view="shifts"><span>👥 Staff & Shifts</span></button>
+        <button type="button" class="nav-item" data-view="closing"><span>🧾 Shift Closing</span></button>
+        <button type="button" class="nav-item" data-view="manage_config"><span>⚙️ Customize Hotel & Menu</span></button>
+        <a href="qr-hub.html" target="_blank" class="nav-item" style="text-decoration:none;"><span>📱 QR Code Hub & Print</span></a>
+        <a href="legal.html" target="_blank" class="nav-item" style="text-decoration:none;"><span>⚖️ Legal & Compliance</span></a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div style="display:flex;gap:6px;margin-bottom:6px;">
+          <a href="qr-hub.html" target="_blank" class="btn btn-outline btn-sm" style="flex:1;padding:4px 6px;font-size:0.75rem;text-align:center;">📱 QR Hub</a>
+          <a href="legal.html" target="_blank" class="btn btn-outline btn-sm" style="flex:1;padding:4px 6px;font-size:0.75rem;text-align:center;">⚖️ Legal</a>
+        </div>
+        <a href="index.html" class="btn btn-outline btn-sm">🌐 Customer Site</a>
+        <a href="owner.html" class="btn btn-gold btn-sm">📈 Owner Dashboard</a>
+        <button type="button" id="staff-logout-btn" class="btn btn-danger btn-sm">Sign Out</button>
+      </div>
+    </aside>
+
+    <main class="portal-main">
+      <header class="portal-topbar no-print">
+        <div class="topbar-left">
+          <h2 id="staff-view-title" style="margin:0;font-size:1.25rem;">Reception Dashboard</h2>
+        </div>
+        <div class="topbar-right">
+          <span class="badge badge-ok" id="active-staff-badge">Priya Thakur (Receptionist)</span>
+          <button type="button" id="btn-quick-walkin" class="btn btn-primary btn-sm">+ Walk-In / New Booking</button>
+          <button type="button" id="btn-kds-sound" class="btn btn-outline btn-sm" title="Kitchen Audio Alerts">🔔 Alerts ON</button>
+        </div>
+      </header>
+
+      <div class="portal-content" id="staff-view-container"></div>
+    </main>
+  </div>
+
+  <!-- Mobile Bottom Nav for Staff -->
+  <div id="staff-mobile-nav" class="staff-mobile-nav hidden no-print">
+    <button type="button" data-view="dashboard"><span>📊</span><span>Desk</span></button>
+    <button type="button" data-view="pos"><span>🍽️</span><span>POS</span></button>
+    <button type="button" data-view="kds"><span>👨‍🍳</span><span>KDS</span></button>
+    <button type="button" data-view="housekeeping"><span>🧹</span><span>HK</span></button>
+    <button type="button" data-view="requests"><span>🛎️</span><span>Req</span></button>
+  </div>
+
+  <!-- Staff Action Modal (Walk-in / Check-in / Checkout / Folio) -->
+  <div id="staff-modal" class="modal-backdrop hidden">
+    <div class="modal-card" style="max-width:740px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;" class="no-print">
+        <h3 id="staff-modal-title" style="margin:0;">Modal</h3>
+        <button type="button" id="staff-modal-close" class="btn btn-outline btn-sm">✕ Close</button>
+      </div>
+      <div id="staff-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Hardware Print Portal & Modal Output -->
+  <div id="print-receipt-portal" class="print-only"></div>
+  <div id="toast-container" class="toast-container no-print"></div>
+  <script type="module" src="js/staff.js?v=4"></script>
+</body>
+</html>

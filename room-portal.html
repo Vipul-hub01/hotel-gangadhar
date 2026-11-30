@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Guest & Dine-In QR Portal | Hotel Gangadhar OS</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="css/tokens.css?v=7">
+  <link rel="stylesheet" href="css/customer.css?v=7">
+</head>
+<body>
+  <div class="top-promo-bar no-print">
+    <div><strong>HOTEL GANGADHAR</strong> • Digital Guest & Dine-In QR Portal</div>
+    <div style="display:flex;align-items:center;gap:14px;">
+      <a href="index.html" class="os-pill-link">← Hotel Gangadhar Home</a>
+      <a href="tel:+917807674622" class="os-pill-link" style="color:#FBBF24;font-weight:700;">📞 Call Front Desk</a>
+    </div>
+  </div>
+
+  <main class="section" style="padding-top:28px;">
+    <div class="portal-card" style="margin-bottom:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
+      <div>
+        <div class="eyebrow" id="rp-portal-eyebrow">C5 • TOUCHLESS QR SERVICE PORTAL</div>
+        <h1 id="rp-room-title" style="margin-bottom:4px;">Guest Service Portal</h1>
+        <div id="rp-guest-status" style="font-size:0.9rem;color:var(--text-muted);">Validating QR token...</div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+        <select id="rp-room-switcher" class="field-input" aria-label="Switch Room or Table" style="min-width:240px;font-weight:600;"></select>
+        <a href="tel:+917807674622" class="btn btn-outline btn-sm">📞 Call Reception</a>
+      </div>
+    </div>
+
+    <!-- Quick Service Actions Grid (Dynamically rendered based on Room vs Table mode) -->
+    <div class="grid-4" style="margin-bottom:28px;" id="rp-actions-grid"></div>
+
+    <!-- Maintenance Quick Form (Hidden by default, available in room mode) -->
+    <div id="rp-maint-box-wrapper" class="hidden">
+      <div id="rp-maint-box" class="portal-card hidden" style="margin-bottom:24px;">
+        <h3 style="margin-bottom:10px;">Report Room Maintenance Issue</h3>
+        <form id="rp-maint-form" style="display:grid;gap:12px;">
+          <div class="form-grid-2">
+            <div class="field-group"><label>Issue Category</label>
+              <select id="rp-maint-cat" class="field-input">
+                <option>AC / Heater</option><option>Geyser / Hot Water</option><option>TV / Wi-Fi</option><option>Plumbing / Washroom</option><option>Electrical / Lighting</option>
+              </select>
+            </div>
+            <div class="field-group"><label>Details</label>
+              <input id="rp-maint-desc" class="field-input" placeholder="Describe the issue..." required>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;">
+            <button type="submit" class="btn btn-primary btn-sm">Send to Maintenance Team</button>
+            <button type="button" class="btn btn-outline btn-sm" id="rp-maint-cancel">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Ordering Section + Live Status -->
+    <div class="res-grid">
+      <div class="portal-card">
+        <h3 style="margin-bottom:6px;" id="rp-order-heading">Order Food from Mountain Kitchen</h3>
+        <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:14px;" id="rp-order-subtitle">Freshly prepared and delivered straight to your location. Direct KDS integration.</p>
+        <div id="rp-menu-list" style="display:grid;gap:10px;max-height:460px;overflow-y:auto;padding-right:4px;"></div>
+      </div>
+
+      <div style="display:grid;gap:20px;align-content:start;">
+        <div class="portal-card">
+          <h3 style="margin-bottom:10px;">Your Order Plate</h3>
+          <div id="rp-cart-list"></div>
+          <button type="button" class="btn btn-gold" style="width:100%;margin-top:14px;padding:12px;font-size:0.95rem;font-weight:700;" id="rp-place-order-btn">Send Order to Kitchen</button>
+        </div>
+
+        <div class="portal-card">
+          <h3 style="margin-bottom:10px;" id="rp-live-section-title">Live Status</h3>
+          <div id="rp-live-status"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="toast-container" class="toast-container no-print"></div>
+  <script type="module" src="js/room-portal.js?v=4"></script>
+</body>
+</html>

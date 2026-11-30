@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Gangadhar | Restaurant POS Terminal & Staff OS</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="css/tokens.css?v=8">
+  <link rel="stylesheet" href="css/portal.css?v=6">
+  <style>
+    body {
+      background: #070908;
+      color: #FAF7F2;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: clip;
+    }
+    .pos-screen-layout {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      min-height: 100vh;
+    }
+    @media (max-width: 900px) {
+      .pos-screen-layout {
+        grid-template-columns: 1fr;
+      }
+      .pos-sidebar {
+        display: none;
+      }
+    }
+    .pos-sidebar {
+      background: #0A0D0B;
+      border-right: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 24px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .pos-brand-crest {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .pos-crest-img {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      border: 2px solid #C59B4A;
+      padding: 3px;
+      background: #141A17;
+      box-shadow: 0 0 20px rgba(197, 155, 74, 0.35);
+      object-fit: cover;
+    }
+    .pos-brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-top: 10px;
+      letter-spacing: 0.05em;
+    }
+    .pos-brand-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #E58B20;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .pos-nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+      margin-top: 10px;
+    }
+    .pos-nav-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px;
+      border-radius: var(--r-pill);
+      color: #A3B3AB;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      text-align: left;
+      width: 100%;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .pos-nav-item:hover {
+      background: #141A17;
+      color: #FFFFFF;
+    }
+    .pos-nav-item.active {
+      background: linear-gradient(135deg, #E58B20 0%, #D47910 100%);
+      color: #000000;
+      font-weight: 800;
+      box-shadow: 0 4px 16px rgba(229, 139, 32, 0.4);
+    }
+    .pos-sidebar-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .pos-foot-link {
+      color: #71827A;
+      font-size: 0.78rem;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      transition: color 0.2s;
+    }
+    .pos-foot-link:hover {
+      color: #FAF7F2;
+      background: #141A17;
+    }
+    .pos-main-container {
+      padding: 24px;
+      background: #070908;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Fullscreen Restaurant POS Security Lock Screen -->
+  <div id="pos-lock-screen" class="pos-lock-overlay">
+    <div class="pos-lock-box">
+      <div style="display:flex;flex-direction:column;align-items:center;margin-bottom:16px;">
+        <img src="assets/images/logo.png" alt="Hotel Gangadhar" style="width:68px;height:68px;border-radius:50%;border:2px solid #E58B20;background:#141A17;box-shadow:0 0 25px rgba(229,139,32,0.4);object-fit:cover;">
+        <h2 style="font-family:var(--font-serif);font-size:1.4rem;color:#FFFFFF;margin:12px 0 2px;letter-spacing:0.04em;">MAXX FOOD POINT POS</h2>
+        <div style="font-size:0.75rem;color:#E58B20;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;">Hotel Gangadhar Operations</div>
+      </div>
+
+      <div style="font-size:0.84rem;color:#A3B3AB;margin-bottom:16px;">
+        🔒 Terminal Locked • Enter Staff PIN to Unlock
+      </div>
+
+      <!-- Quick Role Select Chips -->
+      <div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:18px;">
+        <button type="button" class="staff-quick-pill selected" data-pin="8888" data-role="Restaurant Manager" data-name="Vikram Chauhan">👑 Mgr Vikram</button>
+        <button type="button" class="staff-quick-pill" data-pin="9999" data-role="Cashier" data-name="Pooja Sharma">💳 Cashier Pooja</button>
+        <button type="button" class="staff-quick-pill" data-pin="5555" data-role="Waiter" data-name="Karan Negi">🍽️ Waiter Karan</button>
+        <button type="button" class="staff-quick-pill" data-pin="3333" data-role="Chef" data-name="Chef Mahender">👨‍🍳 Chef Mahender</button>
+        <button type="button" class="staff-quick-pill" data-pin="7777" data-role="Owner" data-name="Owner Control">👔 Master Owner</button>
+      </div>
+
+      <!-- 4 PIN Indicator Dots -->
+      <div class="pos-pin-dots" id="pos-pin-dots">
+        <div class="pos-pin-dot" id="dot-0"></div>
+        <div class="pos-pin-dot" id="dot-1"></div>
+        <div class="pos-pin-dot" id="dot-2"></div>
+        <div class="pos-pin-dot" id="dot-3"></div>
+      </div>
+
+      <!-- Numeric Touch Keypad -->
+      <div class="pos-keypad-grid" id="pos-keypad">
+        <button type="button" class="pos-key-btn" data-key="1">1</button>
+        <button type="button" class="pos-key-btn" data-key="2">2</button>
+        <button type="button" class="pos-key-btn" data-key="3">3</button>
+        <button type="button" class="pos-key-btn" data-key="4">4</button>
+        <button type="button" class="pos-key-btn" data-key="5">5</button>
+        <button type="button" class="pos-key-btn" data-key="6">6</button>
+        <button type="button" class="pos-key-btn" data-key="7">7</button>
+        <button type="button" class="pos-key-btn" data-key="8">8</button>
+        <button type="button" class="pos-key-btn" data-key="9">9</button>
+        <button type="button" class="pos-key-btn action-btn" data-key="clear">Clear</button>
+        <button type="button" class="pos-key-btn" data-key="0">0</button>
+        <button type="button" class="pos-key-btn action-btn" data-key="back">⌫</button>
+      </div>
+
+      <button type="button" id="pos-unlock-btn" class="btn btn-gold" style="width:100%;padding:14px;font-size:1rem;font-weight:800;border-radius:18px;background:linear-gradient(135deg, #E58B20 0%, #D47910 100%);color:#000;box-shadow:0 6px 20px rgba(229,139,32,0.4);border:none;cursor:pointer;">
+        Unlock Terminal →
+      </button>
+
+      <div style="margin-top:16px;display:flex;justify-content:center;gap:16px;">
+        <a href="index.html" style="font-size:0.8rem;color:#71827A;text-decoration:none;">← Customer Website</a>
+        <a href="staff.html" style="font-size:0.8rem;color:#C59B4A;text-decoration:none;">Hotel Staff OS →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Restaurant POS Grid (Hidden when locked) -->
+  <div class="pos-screen-layout hidden" id="pos-app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="pos-sidebar no-print">
+      <div>
+        <div class="pos-brand-crest">
+          <img src="assets/images/logo.png" alt="Hotel Gangadhar" class="pos-crest-img">
+          <div class="pos-brand-name">HOTEL GANGADHAR</div>
+          <div class="pos-brand-tag">HIMALAYAN KITCHEN & POS</div>
+        </div>
+
+        <nav class="pos-nav-list" id="pos-terminal-nav">
+          <button type="button" class="pos-nav-item active" data-pos-view="tables">
+            <span>🪑</span>
+            <span>Table Management</span>
+          </button>
+          <button type="button" class="pos-nav-item" data-pos-view="billing">
+            <span>🧾</span>
+            <span>Walkin Billing</span>
+          </button>
+          <button type="button" class="pos-nav-item" data-pos-view="orders">
+            <span>📋</span>
+            <span>Orders & Bills</span>
+          </button>
+          <button type="button" class="pos-nav-item" data-pos-view="staff">
+            <span>👥</span>
+            <span>Staff Roster</span>
+          </button>
+          <a href="staff.html?view=manage_config" class="pos-nav-item" style="text-decoration:none;">
+            <span>🍽️</span>
+            <span>Menu Manager</span>
+          </a>
+          <a href="staff.html?view=closing" class="pos-nav-item" style="text-decoration:none;">
+            <span>📊</span>
+            <span>Reports</span>
+          </a>
+          <a href="staff.html?view=manage_config" class="pos-nav-item" style="text-decoration:none;">
+            <span>⚙️</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pos-sidebar-bottom">
+        <button type="button" id="pos-lock-terminal-btn" class="pos-foot-link" style="width:100%;border:1px solid rgba(239,68,68,0.3);background:rgba(239,68,68,0.1);color:#FCA5A5;cursor:pointer;font-weight:700;">
+          <span>🔒</span>
+          <span>Lock POS Terminal</span>
+        </button>
+        <a href="index.html" class="pos-foot-link">
+          <span>🌐</span>
+          <span>Live Customer Website</span>
+        </a>
+        <a href="staff.html" class="pos-foot-link">
+          <span>🏨</span>
+          <span>Hotel Operations OS</span>
+        </a>
+        <div style="text-align:center;padding-top:8px;font-size:0.75rem;color:#C59B4A;font-weight:700;">
+          ⛰️ Pure Himalayan Taste
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Live Terminal Content -->
+    <main class="pos-main-container" id="pos-terminal-main"></main>
+  </div>
+
+  <!-- Shared Staff Action Modal -->
+  <div id="staff-modal" class="modal-backdrop hidden no-print">
+    <div class="modal-card pos-dark-modal-card" style="max-width:720px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+        <h3 id="staff-modal-title" style="margin:0;color:#FFFFFF;">Modal</h3>
+        <button type="button" id="staff-modal-close" class="btn btn-outline btn-sm">✕ Close</button>
+      </div>
+      <div id="staff-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Hardware Print Portal & Modal -->
+  <div id="print-receipt-portal" class="print-only"></div>
+  <div id="toast-container" class="toast-container no-print"></div>
+
+  <script type="module" src="js/restaurant-pos.js?v=1"></script>
+</body>
+</html>

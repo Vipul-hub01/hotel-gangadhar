@@ -1099,7 +1099,7 @@ function renderTablesView(el, s) {
             <div class="pos-greeting-sun">☀️</div>
             <div>
               <h2 class="pos-greeting-title">${greeting}</h2>
-              <div class="pos-greeting-sub">Have a great day at Maxx Food Point</div>
+              <div class="pos-greeting-sub">Have a great day at Hotel Gangadhar Kitchen & Restaurant</div>
             </div>
           </div>
 
